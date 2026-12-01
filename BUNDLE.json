@@ -1,0 +1,4827 @@
+{
+  "host": "claude",
+  "displayName": "Claude Code",
+  "returnUrl": "claude://",
+  "wrapper": "scripts/zohocreator",
+  "bundleVersion": "0.1.0",
+  "extensionVersion": "0.1.0",
+  "cliVersion": "0.1.0",
+  "commit": null,
+  "builtAt": "2026-12-01",
+  "node": "v26.12.1",
+  "payloadSha": "ed975a98bf1fce8142db073e273f089fdb4a4120515ffab19aa7285d059ee9bf",
+  "files": [
+    {
+      "path": ".claude-plugin/icon.png",
+      "bytes": 24314,
+      "mode": "0644",
+      "sha256": "2d4b9ed95f60b04453ed6920d0cc37f8bb031f7d22c0ff3e1110a4241b501c4c"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "bytes": 454,
+      "mode": "0644",
+      "sha256": "442db7b7ba5e803b7db98f0f80e729e8270c9945ea9101346b9f14150aa336e7"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "bytes": 885,
+      "mode": "0644",
+      "sha256": "b2f8cb5e8e3e623dcd102b2df6ce5c63dd4f0c0d4bc20c73216b051f118f8cbe"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1281,
+      "mode": "0644",
+      "sha256": "e0b70dd0d8c09a06db6b940c0bde8f95ecc047cede9ae3743553b92063cacf9d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4415,
+      "mode": "0644",
+      "sha256": "bfc9de8856f93d03d5dc53f254a5b548f8268979e98294912a7297c07259e1f8"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 212126,
+      "mode": "0644",
+      "sha256": "69ace407c260cf2617c02dab2394bf9b0eb6ab95bfc107bbf14daf359bd31285"
+    },
+    {
+      "path": "hooks/confirm-zcreator.js",
+      "bytes": 10749,
+      "mode": "0755",
+      "sha256": "5496517c46b2e3d44fcd95bcaf7961ec365a78e45206386206125f251a97aa10"
+    },
+    {
+      "path": "hooks/hooks.json",
+      "bytes": 256,
+      "mode": "0644",
+      "sha256": "40615cc74f483a657b9909ae779229d7a93dec74d9080514d5ee1e216c1e2e8d"
+    },
+    {
+      "path": "scripts/zohocreator",
+      "bytes": 4691,
+      "mode": "0755",
+      "sha256": "843a816082775e16e6160436948e57535a7f68344bbdb95592b12ce4392cbdfc"
+    },
+    {
+      "path": "scripts/zohocreator.cmd",
+      "bytes": 4081,
+      "mode": "0644",
+      "sha256": "dbfae407de806c7b36c12de8c10d1c9534a5b6b3913acd9261b7e92e212d2779"
+    },
+    {
+      "path": "skills/app-demo-video/SKILL.md",
+      "bytes": 1454,
+      "mode": "0644",
+      "sha256": "e19a85d44940398bd7b4cdbd80eadd5be26f65967bf963518a9c1be00a2375f4"
+    },
+    {
+      "path": "skills/app-user-guide/SKILL.md",
+      "bytes": 1656,
+      "mode": "0644",
+      "sha256": "691d90442ce53c29e7d0559d6509c18c2a9f644ea34f4114a0e7c8bf35cc49ba"
+    },
+    {
+      "path": "skills/build-deploy/SKILL.md",
+      "bytes": 74669,
+      "mode": "0644",
+      "sha256": "587ed4546b509f0f24dc9391192ce01832655af1887436ab6ac794a36fe82f80"
+    },
+    {
+      "path": "skills/build-deploy/kit/README.md",
+      "bytes": 5188,
+      "mode": "0644",
+      "sha256": "d459b2cce01762f480d5a131f6eac03552d481fc446ebda93567e4de2fa54d9c"
+    },
+    {
+      "path": "skills/build-deploy/kit/cli/README.md",
+      "bytes": 6695,
+      "mode": "0644",
+      "sha256": "536189f881409d944f2da35e70452efff3020444f533ee2ed4bc82f149a721a4"
+    },
+    {
+      "path": "skills/build-deploy/kit/cli/bin/zcreator.js",
+      "bytes": 395412,
+      "mode": "0755",
+      "sha256": "68e25aa9eb2688675e68784011740716edd1429221e5066a7afdc7c2d0d910fc"
+    },
+    {
+      "path": "skills/build-deploy/kit/cli/package.json",
+      "bytes": 646,
+      "mode": "0644",
+      "sha256": "2c51e278475ac7ad14eedad104b69df1490e9932e9255efb377d20b8ccdd8ac3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/common/app-settings.md",
+      "bytes": 0,
+      "mode": "0644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/common/localization.md",
+      "bytes": 0,
+      "mode": "0644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/connections/connections.md",
+      "bytes": 9182,
+      "mode": "0644",
+      "sha256": "7e4bdb0b59a42f8420b00a508a72dafaeecc88864d898e2bdfba58dac5f59dac"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/connections/connector-info-response.md",
+      "bytes": 9406,
+      "mode": "0644",
+      "sha256": "efa58e78bfadb9661d7dbe67ae4a684a5bd4a2963d8974e490638fc6e330131f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/connections/custom-connectors.md",
+      "bytes": 10757,
+      "mode": "0644",
+      "sha256": "2458004ab4044739dfbab1c66f8613afceeb1a784b1cfec86b2816751b0980ad"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/connections/datasources.md",
+      "bytes": 14014,
+      "mode": "0644",
+      "sha256": "4c33b63ef8f4b2df6a53bcd722f8afb521ab5854e8212241968dc461482e56d5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/connections/index.md",
+      "bytes": 8563,
+      "mode": "0644",
+      "sha256": "7a08395a78345a5ad4cb15d67c294555f7e1f4ecee861ec175038dc39296d83c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/custom_api/custom-api.md",
+      "bytes": 7687,
+      "mode": "0644",
+      "sha256": "a6f356fa8d9f11c45325ee4caf4c3de73fb3a5dac1e6b35375f6504392cf1d0b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/customer_portal/customer_portal.md",
+      "bytes": 10339,
+      "mode": "0644",
+      "sha256": "2bdafa3ce103504749d95a888af757e1657a45bd54cd07664b60b1b6e0712e14"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/customization.md",
+      "bytes": 4684,
+      "mode": "0644",
+      "sha256": "e7c45f5300f5f2348153bfb3df4e1d0aa82809aff026d7eaee00422d45b81782"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Intuit/create-record.md",
+      "bytes": 2608,
+      "mode": "0644",
+      "sha256": "47067724ec94e67d8aec90d8564dc06b7a4b1294db8224769e4169ecae241f77"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Intuit/fetch-records.md",
+      "bytes": 2514,
+      "mode": "0644",
+      "sha256": "9e27934cf4bbf56949a2b643c09fb632324610129ef5310e509c8c577def285a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Intuit/index.md",
+      "bytes": 284,
+      "mode": "0644",
+      "sha256": "843fb1e6d2604765e5e2096ab975a23d897742058038b0a9a69d00df06b9597b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/analytics/add-row.md",
+      "bytes": 1234,
+      "mode": "0644",
+      "sha256": "d09cd8016bc7859e3c0e9986161d04de3d31bddffac9bccea23aee0567adde06"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/analytics/delete-row.md",
+      "bytes": 1078,
+      "mode": "0644",
+      "sha256": "db6f85f88a0987ef69eb6b97aea72e3837bd80506c4aa690c0cb5a9445163d8e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/analytics/index.md",
+      "bytes": 376,
+      "mode": "0644",
+      "sha256": "e40e81ad8fbbb75ea636aeda1a15a105614617abbfed15ab0cfab5ad63791902"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/analytics/update-row.md",
+      "bytes": 1317,
+      "mode": "0644",
+      "sha256": "7c1f1179f6d6458cc2a1cfc0cf956257df3d588e69d668bf3042e2a93652083b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/billing/create-record.md",
+      "bytes": 1767,
+      "mode": "0644",
+      "sha256": "2392a238f320e2292c2ec880a35f6c9dbd2039dcb53823a23f07113d1a131752"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/billing/fetch-record-by-id.md",
+      "bytes": 1496,
+      "mode": "0644",
+      "sha256": "6e0b8d5e89fadc58838f341ab2209a5ca77235cb2a87248def3b3501d4f6a60a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/billing/fetch-records.md",
+      "bytes": 1925,
+      "mode": "0644",
+      "sha256": "e982522c59e5802c814597da86708770e4deaba8dee9e8d7459bbdab58c471e4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/billing/get-organization.md",
+      "bytes": 1032,
+      "mode": "0644",
+      "sha256": "3b750e53281f04d58cc2ee9a3e48e4aff7f8e92e3e0b32bf1a337b70da8caea3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/billing/index.md",
+      "bytes": 636,
+      "mode": "0644",
+      "sha256": "649fb4855438dbc458598177b424bbc9412eab5f4dffba87e59f764669e05825"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/billing/update-record.md",
+      "bytes": 2150,
+      "mode": "0644",
+      "sha256": "de8c751b1eda6638463bc1d7d36033a18525eba5eeadcbce0c8815da18b82086"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/create-appointment.md",
+      "bytes": 3036,
+      "mode": "0644",
+      "sha256": "938501dc06b88bec31294adaf64b3fdb3678d2a550ec9d569a5f2edcf9859d85"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/get-available-slots.md",
+      "bytes": 1282,
+      "mode": "0644",
+      "sha256": "c5ef815945ce254eaf94a6e243897e5e9b117ec5c375863022cdaebf0537b1d2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/get-record-by-id.md",
+      "bytes": 1252,
+      "mode": "0644",
+      "sha256": "bf82e67ab2c1d824932c0e1e465ad34c27c6d3206645da17d572111a3be32e04"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/get-related-records.md",
+      "bytes": 1391,
+      "mode": "0644",
+      "sha256": "598afae1cc1b3a0139a152e71404422b45d1a0a17bdf2158baf1f58698d3fdf8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/get-workspaces.md",
+      "bytes": 757,
+      "mode": "0644",
+      "sha256": "f28449ff0d16c570a93836cc8460bda745fb43a0dd5ec0a0e956211d17e60938"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/index.md",
+      "bytes": 807,
+      "mode": "0644",
+      "sha256": "8b4abb996f1764cbe03a8274eeaef798e9455941f5d92fd8b83e76b402041099"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/bookings/update-record.md",
+      "bytes": 2267,
+      "mode": "0644",
+      "sha256": "de76712228026df44f811665696634c75cb0b961449f9e64a2280f2f9939e668"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/create-record.md",
+      "bytes": 1906,
+      "mode": "0644",
+      "sha256": "f48b68512257655af4285e2590d9b385e3eabb93172f9aa1c49ce4a0888cad4b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/fetch-record-by-id.md",
+      "bytes": 1567,
+      "mode": "0644",
+      "sha256": "90df6c7b12782325c77ebb8fa7ec8cacec5cb6ffc935aca8b5b37957c79a34a5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/fetch-records.md",
+      "bytes": 2003,
+      "mode": "0644",
+      "sha256": "e716b5bf2c75b9137cdf5d0e248f01b07dff6acd0736118b8e33d865c433ae21"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/get-organizations.md",
+      "bytes": 914,
+      "mode": "0644",
+      "sha256": "e2b3e86b2077c2d328bd389b13bdd9b98ab546a202efbf086e1c3ee643c7d8f4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/get-templates.md",
+      "bytes": 1338,
+      "mode": "0644",
+      "sha256": "bbfbc239eea321e3355fb519ed4a6e6f53249d9953c3a6e46a98371698ebaa8c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/index.md",
+      "bytes": 827,
+      "mode": "0644",
+      "sha256": "c10e0c07db3e370cd60409945206863d1ce0749e933e3453a02b3c64e18daad8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/mark-status.md",
+      "bytes": 1766,
+      "mode": "0644",
+      "sha256": "314be2b45c09e3daaebc7b6227805654897890266b5729662c984ba1e0bee5c6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/books/update-record.md",
+      "bytes": 1841,
+      "mode": "0644",
+      "sha256": "be1b32b94632713d7f1d0c11463b6f81520037dccb93e81b445f0972a1cbc15e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/calendar-create-event.md",
+      "bytes": 5926,
+      "mode": "0644",
+      "sha256": "cfd0fd9801af1c461e99782e6a9b6d313be0235f2202de65497d5826b169fe76"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/create-record.md",
+      "bytes": 2468,
+      "mode": "0644",
+      "sha256": "498e74a9fc8b669a02a9de1c13f6682da46b9b8f428e3e0f094d81297ee3804f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/delete-record.md",
+      "bytes": 1239,
+      "mode": "0644",
+      "sha256": "13a90e130d06a00b7be376bf96807edb9a17f3d96d6a635dbde4e67c9a6302e5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/delete-records.md",
+      "bytes": 1400,
+      "mode": "0644",
+      "sha256": "115bf73e0893ec8cda4303de91e5a1c3db28338d6f04f85a80e2b7e04d31a696"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/edit-message.md",
+      "bytes": 1687,
+      "mode": "0644",
+      "sha256": "c14dec02ac653385f35428c101bbbb41b7029aae4c737292fc0cc247a84a2302"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/extension-tasks.md",
+      "bytes": 1964,
+      "mode": "0644",
+      "sha256": "aacc2644bd544c2f822a87b5852187a19ab5e53b0e559860d188a3b3e5ce09cf"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/get-record-by-id.md",
+      "bytes": 1388,
+      "mode": "0644",
+      "sha256": "6568bfd7883dc66d752de50435cfd5eac2866ad9fb53df194aa978fb2fbbc65f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/get-records.md",
+      "bytes": 2456,
+      "mode": "0644",
+      "sha256": "cacabddf84ff222a71e51c36a7764220c5e7a61dcb6bca838db0d7f09d92f08b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/index.md",
+      "bytes": 3161,
+      "mode": "0644",
+      "sha256": "d5699ae33e1d4849a627f3993da6c02a68be95085778d5f88cd92579eea649df"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-bot-as-admin.md",
+      "bytes": 1219,
+      "mode": "0644",
+      "sha256": "cc934f172094df173337d3829dfcbdd1d6a06b78a4c4faec2146613ec5fee28b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-bot.md",
+      "bytes": 1238,
+      "mode": "0644",
+      "sha256": "00ea2023dbe3739427fe13ebeaeaa5ab16f25ede120a497417f673c540c4a0b0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-channel-as-admin.md",
+      "bytes": 1150,
+      "mode": "0644",
+      "sha256": "78d179317c1021d9e0f37a1cf539049d1acd4f447e58698a437f740df61eee14"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-channel.md",
+      "bytes": 1153,
+      "mode": "0644",
+      "sha256": "4fe99d605e9f0460f014571b6f7fcf8f6ea40be624451073a8b18728a47727b8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-chat-as-admin.md",
+      "bytes": 1098,
+      "mode": "0644",
+      "sha256": "c48c2a369ee1e6b51bf4b11b3e3bff8496f011839da3e8c87be13df114c33323"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-chat.md",
+      "bytes": 5986,
+      "mode": "0644",
+      "sha256": "ecb15cd9401a3fa9b56993c7441584a6fc985741fbe2af5ecd750e4a2b3e9104"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/post-to-user.md",
+      "bytes": 1220,
+      "mode": "0644",
+      "sha256": "e8fe1bb74d6558d00b2da2b71b780567cf6b4e40fcebcfed052296cd70529890"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/cliq/update-record.md",
+      "bytes": 1870,
+      "mode": "0644",
+      "sha256": "cb83acec39df4a17393830583da3a7974d3a848b390dcf735eff78f0dedefd83"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/add-comment.md",
+      "bytes": 1610,
+      "mode": "0644",
+      "sha256": "33d93b80804f4d8f859deda40ef8d91ec7ba23d4ddd35d838806356632725ad1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/add-post.md",
+      "bytes": 5141,
+      "mode": "0644",
+      "sha256": "49e7ba7c7701b4862ace389033c15c58e9c26ff88a19c8cca1a31322858ad5b6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/add-users-to-group.md",
+      "bytes": 1607,
+      "mode": "0644",
+      "sha256": "a632c050d042039f603ab02df0a38be800f83d619944cb13eddf042438263631"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/delete-post.md",
+      "bytes": 922,
+      "mode": "0644",
+      "sha256": "8cae2f43d3e6d5de83a3f07b90578db2f6912937cb720aa8c350f34b7fb86935"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/fetch-my-groups.md",
+      "bytes": 947,
+      "mode": "0644",
+      "sha256": "8e8244437def2c3919a9c78a2301ccca95756b68948302bbf0687c599009a275"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/fetch-my-networks.md",
+      "bytes": 807,
+      "mode": "0644",
+      "sha256": "3e2487b7f98761a52af8568b5f6fa0e7d686f6aedbb1253dbaf614e78eb04fc8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/get-post-tpid.md",
+      "bytes": 1952,
+      "mode": "0644",
+      "sha256": "d6d07bc29c9e34bf1f0e994cd24973d06ce4540df86088a226625ebcb19aecc9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/get-post.md",
+      "bytes": 1851,
+      "mode": "0644",
+      "sha256": "490e5122358e8e14d294a4e58d63f065117730f81179e5fa574684ddaea288c1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/index.md",
+      "bytes": 1865,
+      "mode": "0644",
+      "sha256": "5cc6defb1d95d78b28ee0e988463aaeae7b94026a226322712fa62376decd00a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/send-private-message.md",
+      "bytes": 971,
+      "mode": "0644",
+      "sha256": "6f218400e24a7c651acb71726682754fdc0e72d9e803135852f1c8e2b932b012"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/connect/update-post.md",
+      "bytes": 1266,
+      "mode": "0644",
+      "sha256": "9d1887af903aff167446ae13caca7d45707c931e840e10f1f4b057fedac9f9a6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/create-record.md",
+      "bytes": 2886,
+      "mode": "0644",
+      "sha256": "83efafbc0fc331e13474949265ec0868599c8471553839132cfd4697535c29c2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/creator-field-datatype.md",
+      "bytes": 4142,
+      "mode": "0644",
+      "sha256": "665b811bf1ce4cf00c27804d6229449d32081b5e99b5dcf794dab0c46b6c272c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/creator-get-records.md",
+      "bytes": 3003,
+      "mode": "0644",
+      "sha256": "21e3247d8afbb45be97e53deac40abc2b00c27ff62ba9de8e672e46004eb861e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/creator-update-records.md",
+      "bytes": 2341,
+      "mode": "0644",
+      "sha256": "f6005176102318c065696c9b371442ad20fe2913e8b7e3e65c666475a9be3451"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/get-record-by-id.md",
+      "bytes": 1933,
+      "mode": "0644",
+      "sha256": "89314cc046fead665614e05477c8cd7a9b1fdd380cacd58d744c351d263d9a5b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/get-records.md",
+      "bytes": 3003,
+      "mode": "0644",
+      "sha256": "21e3247d8afbb45be97e53deac40abc2b00c27ff62ba9de8e672e46004eb861e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/index.md",
+      "bytes": 1114,
+      "mode": "0644",
+      "sha256": "fd738ccf6e3a2eea4e52710f0bceccbe48a5ff3f2d42e25086c6053c8f7b10a7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/update-record.md",
+      "bytes": 2341,
+      "mode": "0644",
+      "sha256": "f6005176102318c065696c9b371442ad20fe2913e8b7e3e65c666475a9be3451"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/creator/update-records.md",
+      "bytes": 3017,
+      "mode": "0644",
+      "sha256": "8d6847f5ca689d935d0f50314cc937d4aba7716395f5843084ea206a383eeb25"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/attach-file.md",
+      "bytes": 1613,
+      "mode": "0644",
+      "sha256": "abb15c3f5890444e2d2cb0bc0447141d44ba6c73b55205c7c337fe50bdc24384"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/bulk-create-records.md",
+      "bytes": 2585,
+      "mode": "0644",
+      "sha256": "4bb1a78184890cacca8072d403b6f482f110defed71166befa4292aa1fb45473"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/bulk-update-records.md",
+      "bytes": 2452,
+      "mode": "0644",
+      "sha256": "88dbe4ede1b234836f1a54ec4f6cde4afceb8af4c2b321db2d43678a94a931de"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/convert-lead.md",
+      "bytes": 2882,
+      "mode": "0644",
+      "sha256": "f8ac063f2e8d8ca92f8f3a5efc8a3ffa066f0ab3ed67459cb5902169b52a6e72"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/create-record.md",
+      "bytes": 2547,
+      "mode": "0644",
+      "sha256": "985d83ef65ce1413d4f3b29a3115143b4f0ad6d15bb93a2c4aa824497c30e7ba"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/get-record-by-id.md",
+      "bytes": 2007,
+      "mode": "0644",
+      "sha256": "a15de1908d614f8227b2cd0e8fbc2e8011e9ba884047ce22ded536c365ffb4ad"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/get-records.md",
+      "bytes": 2759,
+      "mode": "0644",
+      "sha256": "354eafb23c41c9b8776741b7d7eea297d6f218a98a4dfcd63a4f49c9f7c6bca1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/get-related-records.md",
+      "bytes": 2900,
+      "mode": "0644",
+      "sha256": "5d361e4d291ad145640dc6a3309bf5b40ae4e661b1a12cacd0b738d0909c0e34"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/index.md",
+      "bytes": 1460,
+      "mode": "0644",
+      "sha256": "28e7af4ed354f1e0064ae4813245000300c8c3ad967cb4dc7352cd913d5fa3ee"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/search-records.md",
+      "bytes": 2617,
+      "mode": "0644",
+      "sha256": "2c6d1974cfb87f2323738f9843a90a845c80ce22f4eedc4b7ae5196273e98b60"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/update-record.md",
+      "bytes": 2441,
+      "mode": "0644",
+      "sha256": "5fb510c93d08abb1f694e07755f57850a0626a0924ab593d44224b589e6c8384"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/update-related-record.md",
+      "bytes": 2073,
+      "mode": "0644",
+      "sha256": "d555d44c98ff2bc4a7bd664626b9d71894b2c33cbebbea7f37952b3df2c6d3eb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/crm/upsert-record.md",
+      "bytes": 2391,
+      "mode": "0644",
+      "sha256": "9bcb6a07a7894fa8f9dec08a4de736aae5ccac11fbb641d03d3f83982d122565"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/create-record.md",
+      "bytes": 1937,
+      "mode": "0644",
+      "sha256": "717c5e376adf694530ef199bf95a21adcca050048bb457081f64f4a2488f454c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/create-related-record.md",
+      "bytes": 2658,
+      "mode": "0644",
+      "sha256": "69faa73472d1dab0eb1d9660dd66e1d3fd846b59d5a7d8e6f27c18e229227e5d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/fetch-related-record-by-id.md",
+      "bytes": 2188,
+      "mode": "0644",
+      "sha256": "bac7a44d94f75dfeb989fcb0abf347ab07d2927f19ffc43ddc5d129ce547c038"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/fetch-related-records.md",
+      "bytes": 2491,
+      "mode": "0644",
+      "sha256": "b1aeae0a9b4d6ce634891cd879125f05e616642d753b51601a473cae0288e6dc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/get-records.md",
+      "bytes": 1917,
+      "mode": "0644",
+      "sha256": "7a712398bd65c45d2fed059667304a0b49db0df8287796192b6a7ac353320d88"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/index.md",
+      "bytes": 1382,
+      "mode": "0644",
+      "sha256": "053fd67c95d9da62a3b78fdebb15dc7045f126088119ae2253430ec6625a2d4f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/merge-tickets.md",
+      "bytes": 1885,
+      "mode": "0644",
+      "sha256": "8c92605a0ce15b7fc46c4375982177d38717bcbb8538b8aa922406c45df28563"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/move-ticket.md",
+      "bytes": 1236,
+      "mode": "0644",
+      "sha256": "c5ad0026c6ba2e24077739d205e2c176ba9c73f78e546006d9961745fe45b632"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/search-records.md",
+      "bytes": 2080,
+      "mode": "0644",
+      "sha256": "c8a0b8aa9493bd726497e74f74c407f0f81aaa6ec45904fdbd547d7c61ecc4e3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/split-ticket.md",
+      "bytes": 1684,
+      "mode": "0644",
+      "sha256": "bc50d3c226af1653ef8d1375167b4c12e7889cb473289c66b83514423faf179c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/update-record.md",
+      "bytes": 1967,
+      "mode": "0644",
+      "sha256": "03910de4a38330c6cb739e59b66123039d316398b1e9e02af3b08edbc3037e66"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/desk/update-related-record.md",
+      "bytes": 2864,
+      "mode": "0644",
+      "sha256": "59cf37f020241a0eaff6ca4c0b43c953e6436608f0eddaa0fb891cac979f553b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/Deactivate-User.md",
+      "bytes": 991,
+      "mode": "0644",
+      "sha256": "e9f49995ae06580988be1ffed8fd0843259ec1dca74029f275515996ca40ab4f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/activate-user.md",
+      "bytes": 983,
+      "mode": "0644",
+      "sha256": "3c60fc11760e445e7969eb83640f1c259f37a2c6ca478e053c68da4881a985d4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/add-user-to-a-group.md",
+      "bytes": 1412,
+      "mode": "0644",
+      "sha256": "bb3adf553b787eb19e2ca5e6247c5e668205a828948f3e93b52438d68b768152"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/add-user.md",
+      "bytes": 2348,
+      "mode": "0644",
+      "sha256": "c84d95cf4d6ceee670d26494153c1b4d1cf1517be8ca70d8490bafcc2366ab25"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-custom-fields.md",
+      "bytes": 1043,
+      "mode": "0644",
+      "sha256": "1ff789ff5b3510d26251394e855632b23812e0b78f961b093fbdf337f41cf7c2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-departments.md",
+      "bytes": 1640,
+      "mode": "0644",
+      "sha256": "606378be25549b7dd53a107f54842f080af11fc5abba0fa2bf8c1c824a0e527f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-designations.md",
+      "bytes": 1239,
+      "mode": "0644",
+      "sha256": "e737b3a000dca83beb5c0deb0be0f9d98153e773fd39f4ce77199fa310b653bb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-groups-for-user.md",
+      "bytes": 1366,
+      "mode": "0644",
+      "sha256": "e127fb4378a54e5bc15c2158a61827c67b944a910246665f7727a019e068657a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-groups.md",
+      "bytes": 1742,
+      "mode": "0644",
+      "sha256": "aedc3d5e9fefb204996580874d8b23a74e7fb121b098dce6b03fc29f692e5d36"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-locations.md",
+      "bytes": 1268,
+      "mode": "0644",
+      "sha256": "760a71f2dbbcd79840aeb95a422b98d8293e5b6bf13af67fef3a6f62e369abfa"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-user.md",
+      "bytes": 1935,
+      "mode": "0644",
+      "sha256": "42048a637c644ee31cbc0829139a113f15e37290973e3f83086931433763b730"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/get-users.md",
+      "bytes": 2475,
+      "mode": "0644",
+      "sha256": "eed61a5c1af13ae9d7cc20c0c17fa4270a9c8d7042306cbdc817ae4dbe09645f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/index.md",
+      "bytes": 1683,
+      "mode": "0644",
+      "sha256": "fe105a835db80df47419117747422fbbaaea14c88c134d234c19693bbbdb5402"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/remove-user-from-a-group.md",
+      "bytes": 1021,
+      "mode": "0644",
+      "sha256": "e929c0754c8d3e53abd5a21d1ac4f2a27779947f931430048d39f4edff51b6e2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/directory/update-user.md",
+      "bytes": 2471,
+      "mode": "0644",
+      "sha256": "e72164baaddeb4df9e9bb1c5ded33d91338f8ceb4ac1e880a5a3fa2fd17cd842"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/create-record.md",
+      "bytes": 1943,
+      "mode": "0644",
+      "sha256": "e03d4d0cdde31e2ff377d8e9301f8431f2d8220e976c9dd0eda6f3837a54323b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/get-record-by-id.md",
+      "bytes": 1791,
+      "mode": "0644",
+      "sha256": "712dd47ab116519bc14d1fd2f04ea258af727858c617800eafa502e444e257a3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/get-records.md",
+      "bytes": 2243,
+      "mode": "0644",
+      "sha256": "7c93c37e94c9cfac700d845ff6a508a2388833fe9f7f91dd3dcd36c0d6e0c431"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/get-related-records.md",
+      "bytes": 2134,
+      "mode": "0644",
+      "sha256": "d5ca6ff5822af4449c7f1e28ff1ac6b90763abdd1fc57577b012023ce168b9cf"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/get-transitions.md",
+      "bytes": 1753,
+      "mode": "0644",
+      "sha256": "9cc09aaecf6f31c3a536f2cc2d513201828c9161a7756c361dd3cd5a34b904ed"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/index.md",
+      "bytes": 983,
+      "mode": "0644",
+      "sha256": "c73b4a712e8a3bddc38bb28c25b384882db843ad3f852fa272ec4e9cceb4823f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/search-record.md",
+      "bytes": 1976,
+      "mode": "0644",
+      "sha256": "3c69365ff205a7c6371061f921756024ed849c33b93b57be1be43c4271f3d227"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/update-record.md",
+      "bytes": 1774,
+      "mode": "0644",
+      "sha256": "7b5b70ef74c2cccf3fb42ae8f546a12ff00696ceec7eea6fa584b1148c6bd931"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/fsm/update-transitions.md",
+      "bytes": 2091,
+      "mode": "0644",
+      "sha256": "b6d4913bfb20ae2d6a622df040e415839787e3743f957fb39108d8f95ceab47d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/index.md",
+      "bytes": 3422,
+      "mode": "0644",
+      "sha256": "dfa50706fb9992a6939a0224547a8a9a6db56cf9e2fad9ed8f1e682dcde0a843"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/create-record.md",
+      "bytes": 2969,
+      "mode": "0644",
+      "sha256": "4b1b5797a8bcde11b9451c535d7e3049308d8ae7656c0a9533d8fca75109f962"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/get-organization.md",
+      "bytes": 1194,
+      "mode": "0644",
+      "sha256": "f587be1081b14d5ae0fdee74a9a4e3cca62ba2871f60a45616043e63917b19e1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/get-records-by-id.md",
+      "bytes": 1812,
+      "mode": "0644",
+      "sha256": "1e86405ae71049236e95363f15162ff462eb2af10ab67c7a6743fd554fd1e00d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/get-records.md",
+      "bytes": 3361,
+      "mode": "0644",
+      "sha256": "4d82aece691805c94cb7f5a26d736c1c8380c5c80ecfffa2540a61fd549a7aec"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/index.md",
+      "bytes": 746,
+      "mode": "0644",
+      "sha256": "08c29863450c825a02c0fa3613e83c77d348d89731088c63f09ccb2c42a29f9b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/mark-status.md",
+      "bytes": 1520,
+      "mode": "0644",
+      "sha256": "3bba471c37efabc5b44efe0c09fc07cf6a962b570d4886389b09fa8483da96e1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/inventory/update-record.md",
+      "bytes": 3106,
+      "mode": "0644",
+      "sha256": "99c032ed913b3937305922e2febb51b4ada44d6f5e7d49faa89eb920e064a147"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/invoice/create-record.md",
+      "bytes": 2142,
+      "mode": "0644",
+      "sha256": "8e85522767657f7d88af8d3ad68de16a9b0c3ad8fe281291b9c6942cb333256c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/invoice/fetch-record-by-id.md",
+      "bytes": 1535,
+      "mode": "0644",
+      "sha256": "cd2b22ceb338d66ea7b50d0c0e33cea4df5ccbe589df23f4362686f5fcaa5734"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/invoice/fetch-records.md",
+      "bytes": 2735,
+      "mode": "0644",
+      "sha256": "00bb93e92e2c8093d12d0a30467a339e55740d521d091d7b35a42d30c6caf4c6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/invoice/index.md",
+      "bytes": 538,
+      "mode": "0644",
+      "sha256": "015833f20d46afea3e8061d3677224f6e1638d84b77f0fd0ba34a1c68ef818e7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/invoice/update-record.md",
+      "bytes": 2432,
+      "mode": "0644",
+      "sha256": "4a071467121c8daf4f5d66d79f251c760f8d3c9f19a9043c19857add8ef098d7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/create-folder.md",
+      "bytes": 1320,
+      "mode": "0644",
+      "sha256": "a3da4fa92fde7357905914491f27a3f9f5f3a3ab453cfa5604807a696080f98c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/create-tag.md",
+      "bytes": 973,
+      "mode": "0644",
+      "sha256": "07cf00ecaaea5d846cdcf711553544be3ff78ebe4e88ade9be7be2ea446be9b0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/get-folders.md",
+      "bytes": 1040,
+      "mode": "0644",
+      "sha256": "632c199ac9241dc14f1e95afef7541c7fa1f2a5a2bcba5f9114540bc9fe8ba06"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/get-labels.md",
+      "bytes": 854,
+      "mode": "0644",
+      "sha256": "0c575fbe06535525128d7cea13b06f6aaed2884b616f08752244fafdc534f07b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/get-message.md",
+      "bytes": 1378,
+      "mode": "0644",
+      "sha256": "06c0615058c13b2ecbc99dccc283797da92da08d031af48787e1bb2ba0493381"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/index.md",
+      "bytes": 1278,
+      "mode": "0644",
+      "sha256": "58f6eddc4431333b575a64439832ce076e0fefa316f4b81bedb531839c6fc9e8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/mark-as-read.md",
+      "bytes": 755,
+      "mode": "0644",
+      "sha256": "998849c9846c5e2536cdfc3c76a86856facf309be30889eb0d495c32f898cbb3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/mark-as-unread.md",
+      "bytes": 767,
+      "mode": "0644",
+      "sha256": "8ce3e11a55ff506b164988d57a9a57bb9609356a9471db7ca2b96dd537554bdb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/move-to-folder.md",
+      "bytes": 1319,
+      "mode": "0644",
+      "sha256": "cb8c0749b15942bb6732e77daad5be5f69e497ca555ed11de23c0facd4f6a596"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/remove-flag.md",
+      "bytes": 770,
+      "mode": "0644",
+      "sha256": "25d2551bfc86854dbbf0dca91e3e68ed799f29d3d89a5165b65e33d4105898ff"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/set-flag.md",
+      "bytes": 847,
+      "mode": "0644",
+      "sha256": "3367e8403f42221e89e45614e381f3c3f70150c28232e73da656fcdf4e32d7e0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/mail/set-tag.md",
+      "bytes": 1525,
+      "mode": "0644",
+      "sha256": "b3325bf9c0410830171916853573e17438c49017e1fe258abbac014ff019287c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/map-tasks/distance-between.md",
+      "bytes": 1147,
+      "mode": "0644",
+      "sha256": "106d5280a36e4479e533a5e7906fb80f6a5f80507e0fdded417ef7af96b62a06"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/map-tasks/geocode.md",
+      "bytes": 1244,
+      "mode": "0644",
+      "sha256": "22e706c9385c625f3360209d8a762bd6a825c934af7766a74813ee6ffb8db039"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/map-tasks/index.md",
+      "bytes": 368,
+      "mode": "0644",
+      "sha256": "1724c5557a7e793c894e26ad44e6b90d3f713cc9ee7319f6d149878e92e0f0dd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/map-tasks/rgeocode.md",
+      "bytes": 1246,
+      "mode": "0644",
+      "sha256": "839c64feccda42b47599de2c155755dd1c0c4f7379cc39e849c296fdd42ec608"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/notebook-create-notecard.md",
+      "bytes": 2419,
+      "mode": "0644",
+      "sha256": "fa490b3ab00ce74058401bcc8a89c74f9bc9e954dd249234eabf5586d203aa47"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/Deactivate-User.md",
+      "bytes": 910,
+      "mode": "0644",
+      "sha256": "686eb29ce1ad6a409d910522c78334aa09f101b0a09466b8f8488fb54697ca94"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/activate-user.md",
+      "bytes": 1018,
+      "mode": "0644",
+      "sha256": "202c040427134f62e663beee3d2a8d383a22c82c06ef57a703497e0efabc6ff8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/add-user-to-a-group.md",
+      "bytes": 1359,
+      "mode": "0644",
+      "sha256": "e4f13ce04b7fa2336f9db3316c788b0e87e6fac0234694ffff0ea19f59a2ea97"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/add-user.md",
+      "bytes": 2305,
+      "mode": "0644",
+      "sha256": "f41ddbe63a06bf9eff2d14a00e3a20f6ad042931d4a413b326dc0c3e1269e22e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-custom-fields.md",
+      "bytes": 992,
+      "mode": "0644",
+      "sha256": "bd753a783d4fb4635a4385742bb9440d2a210e8f333b690731504a764700318c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-departments.md",
+      "bytes": 1867,
+      "mode": "0644",
+      "sha256": "d831b78b4d8f545ba293e2cde776d27fe891a99fc0dce1975f553be4928e63de"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-designations.md",
+      "bytes": 1040,
+      "mode": "0644",
+      "sha256": "4c7f882cabf4c1cd7b41d54633fc93494ef2135b9e3bf06a854494f6a4645b07"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-groups-for-user.md",
+      "bytes": 1164,
+      "mode": "0644",
+      "sha256": "598f6fba4ae3a3202f4b5206b6253242cd99c12f33d8a5c6bc8f49728728d86e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-groups.md",
+      "bytes": 1794,
+      "mode": "0644",
+      "sha256": "425939a90529d73cdb1675e0e289f5b7ce58326998150d9123d6c0c57041ef3b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-locations.md",
+      "bytes": 1190,
+      "mode": "0644",
+      "sha256": "29d3c9ba8e3d50afc45e55e92baa7f832df3d782e720581b4b6cb1064fd5a823"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-user.md",
+      "bytes": 2149,
+      "mode": "0644",
+      "sha256": "1f97a2b6963af8e5cce142d74add77b1ef9c81e7b2e20f2b65a94cda6cb0bfaf"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/get-users.md",
+      "bytes": 2313,
+      "mode": "0644",
+      "sha256": "7e8a0d87bff294420dcd988f76bf25b9c11243a82c1d09eb996bcc38b571e127"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/index.md",
+      "bytes": 1624,
+      "mode": "0644",
+      "sha256": "4f84068e9043a532f5f0172ce6c2e46e875b777b469328e301fd5650e7ef0538"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/remove-user-from-a-group.md",
+      "bytes": 979,
+      "mode": "0644",
+      "sha256": "bb1b7d2398b1e2b650383a1d8b407ad2ae3bbb47fcf380d0c2f9020e1a17590d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/one/update-user.md",
+      "bytes": 2430,
+      "mode": "0644",
+      "sha256": "1da390532d0175cfa6d4c7be74d546efe3adad3e8d46c894a6347a842d3dd86d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/people/create-record.md",
+      "bytes": 1258,
+      "mode": "0644",
+      "sha256": "4edb94046140bc927d3466b820ead6556409fd174fe3e4a4304d0425f5a34ae2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/people/fetch-record-by-id.md",
+      "bytes": 1697,
+      "mode": "0644",
+      "sha256": "5032552d4fe6343ac42b940fd4426b6cc9716e3336669586b2a5b0ba2dce682e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/people/fetch-records.md",
+      "bytes": 3009,
+      "mode": "0644",
+      "sha256": "b5c300abf01f7971227912779c03ef82ce5b2c9c8808301a07fcb478b7d5541f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/people/index.md",
+      "bytes": 1005,
+      "mode": "0644",
+      "sha256": "47085f534f60613b4057a49f78bc841b83db8586ac5d5fdb238359bfbe5908ee"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/people/update-record.md",
+      "bytes": 1324,
+      "mode": "0644",
+      "sha256": "5996a21c2a8c007a247a7b29703b69b5fc9cd51eeee64b85d96fe9ebe338b31d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/associate-logs.md",
+      "bytes": 2935,
+      "mode": "0644",
+      "sha256": "0de997bdc462092e895d270f61c6e634bea1611ff0fe4174af4f8371d7ffb14f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/create-project.md",
+      "bytes": 1943,
+      "mode": "0644",
+      "sha256": "8f16966cb722784097724aae02ff96c60201a7a59e0992907b485c3d1fd80afc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/create.md",
+      "bytes": 2747,
+      "mode": "0644",
+      "sha256": "5ed9b8904998315571058b61c8633941701d9a5802d6b34940ca126f7ae5ff74"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/get-portals.md",
+      "bytes": 983,
+      "mode": "0644",
+      "sha256": "73ecbf304b0ee4c34dcc63653be1e9957097cf2187c0eb5eb60f58d5ccd13b66"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/get-project-details.md",
+      "bytes": 1131,
+      "mode": "0644",
+      "sha256": "505a3dec7a54d41560550915532f61efdd282692b2ab77446222eb1eb9914f68"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/get-record-by-id.md",
+      "bytes": 1805,
+      "mode": "0644",
+      "sha256": "9610fa630e954fdc915de3571d52493acb4f7ff5cf330bd246bf88c21b5ede9c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/get-records.md",
+      "bytes": 2542,
+      "mode": "0644",
+      "sha256": "5888c614040ce71826c27b6463ac857272ff685e5abcd2554ea6a87df6599627"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/index.md",
+      "bytes": 1181,
+      "mode": "0644",
+      "sha256": "1fc7e41e5ad32d40ee186dd82c30b96c9898a22574f8614d65744e30c00cf3d0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/update-associated-logs.md",
+      "bytes": 2618,
+      "mode": "0644",
+      "sha256": "e2e12961623c8a01e738050ea4e586f0863d9ebf35877f0436056dbf8044debc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/projects/update.md",
+      "bytes": 2963,
+      "mode": "0644",
+      "sha256": "68002f54379521635eb8a0aa1e248dfc5589ce39b6fd5c39298d8adb611b0773"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/create-record-upload-document.md",
+      "bytes": 1655,
+      "mode": "0644",
+      "sha256": "55ef435defaf474ab6cb797e5004bad9f98ee864f48762c9f42a6761edadd980"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/create-record.md",
+      "bytes": 1769,
+      "mode": "0644",
+      "sha256": "96054566c7a01d6abbed562fcc90507c9bd5c2713eccdc85ca3a2f3a9f451298"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/fetch-record-by-id.md",
+      "bytes": 1355,
+      "mode": "0644",
+      "sha256": "974f8d7c04d0cbcdc50a25d7a3aaf0ef6ccb54fbcf15f88cb154c126a4b8145c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/fetch-records.md",
+      "bytes": 1982,
+      "mode": "0644",
+      "sha256": "fa1ebb66948d20385f89a6a2eaf898757367776d54673ee6d5cd31e3d72050b9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/index.md",
+      "bytes": 892,
+      "mode": "0644",
+      "sha256": "5ac1f86629c742db64eb55c5486efc9cf2a0a87d2e6ff861058f328cc325e755"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/search-records.md",
+      "bytes": 1615,
+      "mode": "0644",
+      "sha256": "f87dcc62bedd5b73537ecc1ffde7dfb425f53556918e2c1588548f28c2f8756d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/update-record.md",
+      "bytes": 1659,
+      "mode": "0644",
+      "sha256": "79cde353c421d2c70c5f4ace1e4ad5e5fb26e4ae4cbffcbf726d569c59008791"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/recruit/upload-files.md",
+      "bytes": 1322,
+      "mode": "0644",
+      "sha256": "064daf504a8c5c27249dbdde4129b54fa5f58a921c826cad030a5224170b184d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/salesiq/index.md",
+      "bytes": 383,
+      "mode": "0644",
+      "sha256": "30c3dbac63715484c9ea4a97089de9a668d954ccefe1cad31f0f574d0acfd3b5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/salesiq/visitorsession-get.md",
+      "bytes": 1804,
+      "mode": "0644",
+      "sha256": "c53c616baa7f550aad0a1da80a044da4f13c6af30b9a8d963de6af03562b56bb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/salesiq/visitorsession-set.md",
+      "bytes": 1555,
+      "mode": "0644",
+      "sha256": "01c8719690e2868efb446a9d99c12db9508f79e6e9e90d7fc4b2ce4ccec70000"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/associate.md",
+      "bytes": 2189,
+      "mode": "0644",
+      "sha256": "7760703f3ad42367adca6be1f5d961804cf0f62788eaa757e1bae7818f743c0d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/create-record.md",
+      "bytes": 2379,
+      "mode": "0644",
+      "sha256": "cb0917e190c5bb48dcfd8db99dc1616ffb0ed13cb05c1ddf7702acabaf98ca1f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/get-record-by-id.md",
+      "bytes": 1749,
+      "mode": "0644",
+      "sha256": "8ef3fb6a17d7710554b2ae2b2fdf01716242efec55a9419a5b04f0194a11ba34"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/get-records.md",
+      "bytes": 2022,
+      "mode": "0644",
+      "sha256": "4d88d691adce4091d7891da9e5e838d060080824a1eb26757ff6aeb66bbe0add"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/index.md",
+      "bytes": 780,
+      "mode": "0644",
+      "sha256": "b4fdb16f3f51f23b78289885a79320ece3598547ab4a25748bc3da215c8517ec"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/sdp-invokeurl.md",
+      "bytes": 2821,
+      "mode": "0644",
+      "sha256": "5a32e9eae2f0db93c172e829ac3634b9024447f451f0bf8fc24d469cd9b51207"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sdp/update-record.md",
+      "bytes": 1944,
+      "mode": "0644",
+      "sha256": "8f37591e30c24615bd3efaccb2785cf7f1ce72112219a910063220990e0db9c4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/create-records.md",
+      "bytes": 2678,
+      "mode": "0644",
+      "sha256": "4fd047ef688cc4623da250938f7175a78c19d1d550eccb78285610f80a03969e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/find.md",
+      "bytes": 2695,
+      "mode": "0644",
+      "sha256": "47ce93058bf11ba891868906f469e2f7d237b16b564a6715e31e0303a1c29709"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/get-records.md",
+      "bytes": 2501,
+      "mode": "0644",
+      "sha256": "c1f9464edca7c7bd3244e1ff40be300d45c69e7fa1274b77cc9630efadc3ac94"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/get-sheets.md",
+      "bytes": 1276,
+      "mode": "0644",
+      "sha256": "5dee7e8ec2bdbd055fefb65a685dc9cc04203129f538d95211ddb2230188cdb9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/index.md",
+      "bytes": 852,
+      "mode": "0644",
+      "sha256": "7b0ec9d5ca6b0693e0eb9998d2e891de14ea372b2017cacb072eedf47f6af595"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/insert-csv.md",
+      "bytes": 2393,
+      "mode": "0644",
+      "sha256": "084de3651c5e7780b1ab8455e43da19575831515fbb6bc3606b68a2ab148a958"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/replace.md",
+      "bytes": 2810,
+      "mode": "0644",
+      "sha256": "6c94678e3f29b72ab1590584d76d871a44740f8dbb337a503a4b415dfc57de90"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sheet/update-records.md",
+      "bytes": 2235,
+      "mode": "0644",
+      "sha256": "e014bd78bfbddfd75ea727aec44459852063e4a6546d001b4c9bfe1e16788e8e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/create-document.md",
+      "bytes": 1701,
+      "mode": "0644",
+      "sha256": "dedf322ea4b7c6ff2c2f3b4a597ea956563392cb798f20a71054ae9d86fad5cb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/download-document.md",
+      "bytes": 727,
+      "mode": "0644",
+      "sha256": "7949cc90fe8631141c93be31f7e711817f80d967674b954efa5e848e752110ae"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/get-document-by-id.md",
+      "bytes": 1383,
+      "mode": "0644",
+      "sha256": "589e265aaa924a46177a62365915c47a49b06ad4790a25708e556099d048ee52"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/get-field-id.md",
+      "bytes": 1258,
+      "mode": "0644",
+      "sha256": "d8465db703e1ec95c0d3950102214f5127edd7d8cd92f99455cf4b74da5a7b3f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/get-template-by-id.md",
+      "bytes": 1437,
+      "mode": "0644",
+      "sha256": "bd80a5c7382bb04b5bf0e9bfb6c5bbc531963ed024de3270fecace1defa4f48b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/get-templates.md",
+      "bytes": 1543,
+      "mode": "0644",
+      "sha256": "ccd656a24f2e49b75f733eb0f2ac5f2452bb0587bf56ad11d0dd1fa4f20534ba"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/index.md",
+      "bytes": 1005,
+      "mode": "0644",
+      "sha256": "28175ee4656e720280adb75f90da64e141ca0c42de1e19e96249dc783c78a4b3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/submit-request.md",
+      "bytes": 2016,
+      "mode": "0644",
+      "sha256": "0e91b3ed289ad552cc68d58baab665d8ab9f01d3c6e53be82f86c50855d07c46"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/sign/update-document.md",
+      "bytes": 2084,
+      "mode": "0644",
+      "sha256": "2214d19a6749176fdb566393e4bad140bd73c3cd2d988fe1bd9661bebdf458db"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/workdrive/create-folder.md",
+      "bytes": 1384,
+      "mode": "0644",
+      "sha256": "b17dc5a4fa6816a861d9331a2ad1ff9d27571ab1fd016e2d125ba4ffc43b07bb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/workdrive/create-team-folder.md",
+      "bytes": 1842,
+      "mode": "0644",
+      "sha256": "0bb4517472be444a6f049a8a6bea14930bced616ebb3d194b029107d600d99e1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/workdrive/index.md",
+      "bytes": 400,
+      "mode": "0644",
+      "sha256": "5d23d687c0923dd9d7109af7b9014de4f70b43bd77004fbea9ab121e74001fc4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/workdrive/upload-file.md",
+      "bytes": 1715,
+      "mode": "0644",
+      "sha256": "ab52ed10dbc899038e13718fe4ada78b87bfec94c98f71837d3c24afd300443e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/GenerateFillableLink.md",
+      "bytes": 1627,
+      "mode": "0644",
+      "sha256": "19c23815d55837b265e4b98162bd5663a857a7e039d3219030b70fdc12f38c2f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/add-update-description.md",
+      "bytes": 1007,
+      "mode": "0644",
+      "sha256": "b7efe82bc14369c73a96244017040a54602694cfd051be56a0da9c0bc14806aa"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/enable-disable-track-changes.md",
+      "bytes": 1129,
+      "mode": "0644",
+      "sha256": "23eac35f643051c45602724f079bb2947b72af5ed1726accb150486e1fd3f216"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/get-all-fields.md",
+      "bytes": 1393,
+      "mode": "0644",
+      "sha256": "bc507a6e5b955400fc0bbbff469aab3a024b1a999205d96abf16212252c82c9c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/get-documents.md",
+      "bytes": 1810,
+      "mode": "0644",
+      "sha256": "30ef3c69cff4801b115987374cbddd61255996315a5fcb3362df13d688bda5b2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/get-fillable-template.md",
+      "bytes": 1234,
+      "mode": "0644",
+      "sha256": "60e7386f61a576a172b718d5e7a1ed13df81d8bd570f637d093d7b5a323dc897"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/get-merge-fields.md",
+      "bytes": 1303,
+      "mode": "0644",
+      "sha256": "07dccc9941c51f11a48dad3f6e3375a530d6b6a90a3f62f7d7fb151f57ee6e0d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/get-merge-templates.md",
+      "bytes": 1250,
+      "mode": "0644",
+      "sha256": "0ce0f521ac4005ea75a7d8783a5bcf907218e2c7d365c6644fe1d20f42b14fab"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/get-sign-templates.md",
+      "bytes": 1242,
+      "mode": "0644",
+      "sha256": "43713104082973c482bfc88af69ea198c29440f176d118e14cd1be3ca1642e0b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/index.md",
+      "bytes": 2548,
+      "mode": "0644",
+      "sha256": "e3f3bc37a81784f592d32194e9d66bb8a1770273c97f389a97c19ec6152f3b55"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/lock-unlock-documents.md",
+      "bytes": 1089,
+      "mode": "0644",
+      "sha256": "d9dae97f1f9b556a4b5fc5929c6c05bd4ae5a740ea9abe6f87560c2aeea59838"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/mark-document-ready.md",
+      "bytes": 948,
+      "mode": "0644",
+      "sha256": "85927712c5caccba9892c788483df3d917032c33de1e38d7270cb81d42eb2312"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/mark-revert-final-documents.md",
+      "bytes": 998,
+      "mode": "0644",
+      "sha256": "c440aa4f0ec2a8a043503f3a29f879db1d6d4441f76850a9b448839082caa961"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/mark-unmark-favorite-document.md",
+      "bytes": 1116,
+      "mode": "0644",
+      "sha256": "451a16a10fc5a68c47ae04b46ac5d9ed0d23612c7b635533d368a1991c2e4858"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/merge-and-invoke.md",
+      "bytes": 1498,
+      "mode": "0644",
+      "sha256": "43dbe9855923db477c7d0742d276a4ec2dac1d9826fd1c5a47adc983bc062de3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/merge-and-send.md",
+      "bytes": 5852,
+      "mode": "0644",
+      "sha256": "52c4d26eeb109d46c66ceaa635facb3efe2b83720c5ac6f61d33ae5972051549"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/merge-and-sign.md",
+      "bytes": 2098,
+      "mode": "0644",
+      "sha256": "ce2068f774ec81469fc88afddd14167a8255b8b6ef754f88d69b6f707d325c6a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/merge-and-store.md",
+      "bytes": 1672,
+      "mode": "0644",
+      "sha256": "3c4546496c817d1f533a2a12699a2283f2581f4be9cc2970c737f25270585553"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/rename-document.md",
+      "bytes": 907,
+      "mode": "0644",
+      "sha256": "781a28259babc9752c63c95e41f5c95fa8aa313668f66cd1cca9f7ddae40e7ac"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/share-document.md",
+      "bytes": 2101,
+      "mode": "0644",
+      "sha256": "e8b229c7bdb7415d7b8345792ec46ab5a37538883abc01e8ae4cffb34252dfae"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/sign-documents.md",
+      "bytes": 3953,
+      "mode": "0644",
+      "sha256": "b6139433e1b9dc449630d57dd2abd68c5311147064e8809766cc854cfcedae04"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/Zoho/writer/upload-document.md",
+      "bytes": 1838,
+      "mode": "0644",
+      "sha256": "e231ed37e871e0cbfcc53ee390792557d1bf19558ba2e402a9731a9026ae5815"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/index.md",
+      "bytes": 1774,
+      "mode": "0644",
+      "sha256": "48deb9833569681b3e859ee40cc8b4aa6c6b5ad72298c00524783b28bf226540"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/salesforce/create-record.md",
+      "bytes": 1238,
+      "mode": "0644",
+      "sha256": "d611edcbc7be79862d42be2b0951c85a00ccc15c866ecec89431d4561734a628"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/salesforce/fetch-record-by-id.md",
+      "bytes": 1395,
+      "mode": "0644",
+      "sha256": "a3d8f348e0307b9a59f6e73136f44a8bf3f41613ec8c7b42e85414bbdde4bc5a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/salesforce/fetch-records.md",
+      "bytes": 1406,
+      "mode": "0644",
+      "sha256": "2cf57bb44fdad16a1f6c83a32e569118959426f56b0860fda3bffb384913e234"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/salesforce/index.md",
+      "bytes": 614,
+      "mode": "0644",
+      "sha256": "bf64f4079b7ae86bdebc7129eedd89e3018e6c81ae7fd3c12808d4e33216c21e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/salesforce/search-records.md",
+      "bytes": 1186,
+      "mode": "0644",
+      "sha256": "ebdc60ea605c265fc20b84351bad414095297b81053914c2786c7e0a58a2fb8b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/salesforce/update-record.md",
+      "bytes": 1239,
+      "mode": "0644",
+      "sha256": "a1b68917f5587258552f78d04bd0e646f6ca629f4614a607cc932f98a330aeb2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/sms-integrations/clockworksms-send-sms.md",
+      "bytes": 820,
+      "mode": "0644",
+      "sha256": "854cf8d201823f74bd2faa7d1d7ec0cba030c8e8b53f45f0ed6d09f1cd24a1fc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/sms-integrations/hoiio-send-sms.md",
+      "bytes": 757,
+      "mode": "0644",
+      "sha256": "74b284e592f446762dc62009241f1ff8800f3769ef6da66814c906dfa4717900"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/sms-integrations/index.md",
+      "bytes": 515,
+      "mode": "0644",
+      "sha256": "4c688702a1248a669baed94a76a762633df797750d0c84ec0c2d257d37aebca8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/sms-integrations/screenmagic-send-sms.md",
+      "bytes": 789,
+      "mode": "0644",
+      "sha256": "128c8ddf3f49d87f7661fcde102528352cc32a9ed72dc62310c13e1261d17ebd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/Integrations/sms-integrations/twilio-send-sms.md",
+      "bytes": 766,
+      "mode": "0644",
+      "sha256": "02a64ec23dcf8e7e3405877cbb2d727e07d4a76d3a69a45a5173e709076a81be"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/analyse-sentiment.md",
+      "bytes": 1430,
+      "mode": "0644",
+      "sha256": "96c094dc2a62cfc8936c4446a2a43ff120268390e4913a52baed6001ef0f4af6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/detect-face.md",
+      "bytes": 5757,
+      "mode": "0644",
+      "sha256": "d451622d03dd02fc3827ecbc4310222e61b1686038c5253269d905470f9813bd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/detect-object.md",
+      "bytes": 3561,
+      "mode": "0644",
+      "sha256": "9cc5a3e396800dc5f8352d1c5acc750f8a71b2cfdb9db6b51243be70af8e89ef"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/find-named-entities.md",
+      "bytes": 2685,
+      "mode": "0644",
+      "sha256": "2ef2d2c14d872cf3d16d454d8ed4524a20363472b0f9b8765919ed5b03edf2b1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/index.md",
+      "bytes": 1487,
+      "mode": "0644",
+      "sha256": "52aa30860120732a96bda56cc806022dcea50adc407a4e5c1a1501b167669e0c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/keyword-extraction.md",
+      "bytes": 3410,
+      "mode": "0644",
+      "sha256": "125c6cda36206fba6b1d8d35a82c56a7bb3c52c226f16187157a9f75dde32aa1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/parse-address.md",
+      "bytes": 2063,
+      "mode": "0644",
+      "sha256": "3737aef7176ea1c016770a4a091360fa6aeca73a143820b710f5f113aecf2002"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/parse-phone-number.md",
+      "bytes": 2377,
+      "mode": "0644",
+      "sha256": "369ed85fd2a98d551bf14c2001fb851b4d0c67f14b980b85e690764e656d3bf2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/predict-language.md",
+      "bytes": 3318,
+      "mode": "0644",
+      "sha256": "a38296634d6085bb53e30bf2ee250ab17c5df4e63f5af1c9253f12c6ae9a03c4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/recognize-text.md",
+      "bytes": 9122,
+      "mode": "0644",
+      "sha256": "c2f518608166f25f8d769f3b527e49a94d866ca2724e4602475188d17a27f120"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/translate.md",
+      "bytes": 3470,
+      "mode": "0644",
+      "sha256": "776d4097fabacb415f83b562705960844a0a9caff1c8a004be8f33e33c981d93"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ai-and-zia/zia-task.md",
+      "bytes": 3927,
+      "mode": "0644",
+      "sha256": "b74f428d7f14885578b2eebedf97359a195dbc20c072815fb27cdbbb0bf9a658"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/clear.md",
+      "bytes": 686,
+      "mode": "0644",
+      "sha256": "1626c5b07976eb3692001592bb279a53aa1cf9bc411a1e57ecd29f9c07dfb512"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/containskey.md",
+      "bytes": 1432,
+      "mode": "0644",
+      "sha256": "191688f2c22ed73ef66a9204d157553411b75684303a2eda06e51c885f16ff89"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/containsvalue.md",
+      "bytes": 916,
+      "mode": "0644",
+      "sha256": "f36587452550c206f71211c8cc4fa14c79c0e5b29b77becd5caa30bf739cb02c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/delete.md",
+      "bytes": 1602,
+      "mode": "0644",
+      "sha256": "7df98ebb8d6a836fc38c6ad1aaf73f478c13a344c3a30c0967ba1b99403c3a59"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/deleteall.md",
+      "bytes": 1267,
+      "mode": "0644",
+      "sha256": "7824759e9f2b561f9ae767065893ae92b9b5618e4713a0937d6f39152ec006b2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/deletekey.md",
+      "bytes": 1457,
+      "mode": "0644",
+      "sha256": "8f34369724323ceadab8a62f249914b7a916250c35b8b76b431c31eef832dff6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/deletekeys.md",
+      "bytes": 1276,
+      "mode": "0644",
+      "sha256": "7420f23baef7317328d902abad52ae65727abf8aa3db85be7f3260d129fdf308"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/distinct.md",
+      "bytes": 928,
+      "mode": "0644",
+      "sha256": "619791c3d4f8b45da9a75bf29393246e2c65bb9f0ebc207b90a7448c7c8f5f36"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/duplicate.md",
+      "bytes": 1330,
+      "mode": "0644",
+      "sha256": "d4e18f59f602ceeba41a44940799702a1069710347e64ec0f261046d692353c8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/get-as-string.md",
+      "bytes": 1110,
+      "mode": "0644",
+      "sha256": "cce4f542e7c98973376a0f350ea3e0a0152f3c92287260e3385933cf235b8ae8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/get.md",
+      "bytes": 1669,
+      "mode": "0644",
+      "sha256": "4fdac993ec8e1d34bbb4dde2f17003ea7d458093b00ce1913ed247ef3464e73d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/getkey.md",
+      "bytes": 1792,
+      "mode": "0644",
+      "sha256": "39bef002f790aa3ff10903d96280eab97b8586efb538d139d61fd47ecdaa61d0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/getlastkey.md",
+      "bytes": 1819,
+      "mode": "0644",
+      "sha256": "9cdd1a49b7a71f76960090c27c4d375b491a6131d155b24d96a0cbb3ff0973f2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/index.md",
+      "bytes": 2369,
+      "mode": "0644",
+      "sha256": "f0aa9a0f1e1c2ef30110edc394258856b532f7edf3377098b49f218e9b4f96b1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/insert.md",
+      "bytes": 2298,
+      "mode": "0644",
+      "sha256": "d4c96147be5df729376b3a066a4c7566bb6df2ef4011da69e921f71665c97c66"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/insertall.md",
+      "bytes": 2074,
+      "mode": "0644",
+      "sha256": "c28ec9165656b0fdf89608a3a809376ffeaff8b709f4fde0170ef928f6efdb84"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/intersect.md",
+      "bytes": 867,
+      "mode": "0644",
+      "sha256": "a963c3dc7b164edf974b6f67a465972682ae5b7a512e630ec3557b01569a5ffd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/isempty.md",
+      "bytes": 1125,
+      "mode": "0644",
+      "sha256": "b7096957ac0287232a1b8d73836b14cc44a99d3ef8dd37f72b69aee52fd4fe6a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/keys.md",
+      "bytes": 950,
+      "mode": "0644",
+      "sha256": "e5a61db2a90f7beae232e581da9fa9fa778b1b5764e7a6ab38f018c62a2ebb5b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/size.md",
+      "bytes": 798,
+      "mode": "0644",
+      "sha256": "ed5ef930deb1438bf8a50e759781b62f5cca7c095973442008651dae8e06c385"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/sort.md",
+      "bytes": 1369,
+      "mode": "0644",
+      "sha256": "2d759477a078bb82a0a58878722c3ae33ffa935c18fed92e76e81bcba224a44f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/sortkey.md",
+      "bytes": 1272,
+      "mode": "0644",
+      "sha256": "c4e5f2b5770e0592c2fd65b860ca8cdb2d501f3f66ea1b9e09673b1149099684"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/to-collection.md",
+      "bytes": 1471,
+      "mode": "0644",
+      "sha256": "495c75ed604eb82f995402de75db6b68c45420faee403afe7d7d349912a77d9b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/update.md",
+      "bytes": 1701,
+      "mode": "0644",
+      "sha256": "c6c3d275f26c0a39d526ca42444dc4cb9322dfa63f65747b0b6fa2d7b8ff2af4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/collections/values.md",
+      "bytes": 961,
+      "mode": "0644",
+      "sha256": "3d999f218bdd25bb3bcb541a4fea99af79179d4f1d7ac7f617b86a8eaf9dd98b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/equals.md",
+      "bytes": 960,
+      "mode": "0644",
+      "sha256": "2d0bbab63d8807e911ef5cb8f78864d3abe977af58a5b91f467365ff03f0dfdc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/index.md",
+      "bytes": 1472,
+      "mode": "0644",
+      "sha256": "1d7dfd2b0b6fb02c69f5f6247d0fc7362f144b85dadd7e813f3e8b4d24fe041f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/is-empty.md",
+      "bytes": 1136,
+      "mode": "0644",
+      "sha256": "3c8f89893f88afa8402a3decacd4a22ca438e9a94f386b82c514b84fb2ba3eea"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/is-file.md",
+      "bytes": 1506,
+      "mode": "0644",
+      "sha256": "d7ac7cfd9a4c94b1ae52db06cbdbb5b137a03dbde342428727e8ca8001ca4449"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/is-valid-object.md",
+      "bytes": 896,
+      "mode": "0644",
+      "sha256": "013cce2e8ae989ec6842a98e5a13da31e55af65e6e10b4d8437e5aedeb5a8fed"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/isdate.md",
+      "bytes": 1420,
+      "mode": "0644",
+      "sha256": "c402d314c487d1d1d69955f68c105c97d522fde363d6615fca5bc7f85f9edfb0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/isnumber.md",
+      "bytes": 1111,
+      "mode": "0644",
+      "sha256": "34484d45e46b0ab5738e975fa5dd7db59e25b4dddf3c640e5818279c98623e41"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/istext.md",
+      "bytes": 1593,
+      "mode": "0644",
+      "sha256": "faa1d1d431deb87383b04beab99d5008ced4dc95f921a90cf36b5e77e1fbd950"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/to-date-time.md",
+      "bytes": 2463,
+      "mode": "0644",
+      "sha256": "f41565427fd22a8acdeef6b67023db6c4b69a6f6b694b8c14256a332f78403c9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/to-number.md",
+      "bytes": 1852,
+      "mode": "0644",
+      "sha256": "e0057a93923c319b2f175ae5f9827b99fb85e2290ca734f051da5e86fe517f5d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/to-text.md",
+      "bytes": 4768,
+      "mode": "0644",
+      "sha256": "6cb61d8d5f42a4f3541ba6ca63e95e01a4ea72e177f47c100e4c5d89450a9aff"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/todate.md",
+      "bytes": 2392,
+      "mode": "0644",
+      "sha256": "eb309d60d4e2ac21b36c5324b80882600f0d2505ccfff7d4888c562b27bdebfb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/todatetimestring.md",
+      "bytes": 5422,
+      "mode": "0644",
+      "sha256": "88f24527634c014bc00e47c3208d6523bae69d67054a94d4616f6cd61e11ec39"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/todecimal.md",
+      "bytes": 1053,
+      "mode": "0644",
+      "sha256": "43fd97a79576d2f27077fe2a5fab91081ab08fa103ae26ac68d420bf35ff5d81"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/common-functions/totime.md",
+      "bytes": 3443,
+      "mode": "0644",
+      "sha256": "31801703e752e0419f7859f5fe1d7d4007543826b48c771356bb354c5f45c064"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/add-business-hour.md",
+      "bytes": 1679,
+      "mode": "0644",
+      "sha256": "2977da9dfff9d31f838c51321804fc6df0ae69ceba3a923626679d2af963e913"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addbusinessday.md",
+      "bytes": 1733,
+      "mode": "0644",
+      "sha256": "b553bb216c1dcad25b9eedfa8d6d49a641029824e815526170e8b8743cef5c03"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addday.md",
+      "bytes": 1440,
+      "mode": "0644",
+      "sha256": "aba235e20dc61aa6c3e9559288f4a831b687962540559e126794d901a02299e6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addhour.md",
+      "bytes": 1929,
+      "mode": "0644",
+      "sha256": "7ab214122604cc69d38e3970fadbf845024d92f828620e2af6493824642344f2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addminutes.md",
+      "bytes": 1983,
+      "mode": "0644",
+      "sha256": "ff9dc7e0721fc9c2b4233a2620278868b064642422eb48ded240a53a3542c731"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addmonth.md",
+      "bytes": 1419,
+      "mode": "0644",
+      "sha256": "9767fe2fb43f18504bb6cac3e44f39ca9ef6c564bc004ad9d2e615d91a1a0860"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addseconds.md",
+      "bytes": 1879,
+      "mode": "0644",
+      "sha256": "20300c4fd7e3eaed7fde6dad294793975ff02891a99a0ec41b789eb2d29354cb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addweek.md",
+      "bytes": 1388,
+      "mode": "0644",
+      "sha256": "0e40c5b9a6352c04379e96ed94152e1f3addd4e7be5057f26a68f6ca397426b2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/addyear.md",
+      "bytes": 1388,
+      "mode": "0644",
+      "sha256": "784b9a13973767b26bb9e6ab782c5bb2c188ab075bd6b82ed81250f2cd839518"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/day.md",
+      "bytes": 1182,
+      "mode": "0644",
+      "sha256": "260624a435c3eea3143974a61390b3560d25e4a8e4cf837817d6111f15240cb2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/days360.md",
+      "bytes": 1009,
+      "mode": "0644",
+      "sha256": "5a9c30f9933e0850903327acafef8c54a29ffb0455470585831ca9aa7d487ada"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/daysbetween.md",
+      "bytes": 1108,
+      "mode": "0644",
+      "sha256": "afdfdb726e66cd65b87af4412b94c20ce1e05b1488b3a5436da77515dc03a0a7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/edate.md",
+      "bytes": 1265,
+      "mode": "0644",
+      "sha256": "50870ebc177e064c08063f306d3b4aa04734e1c89520e73708651681124f3710"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/eomonth.md",
+      "bytes": 1233,
+      "mode": "0644",
+      "sha256": "f291ad31c0de9d8f2477df59b9a73340381b026341d243bd935d9d5830e93fe6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/get-date-time.md",
+      "bytes": 1270,
+      "mode": "0644",
+      "sha256": "cab4ed9bae4bf666583f0ad8d0f6b05fa189b8731ef33cf4638c18648e1994a5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/get-date.md",
+      "bytes": 655,
+      "mode": "0644",
+      "sha256": "8110e098be10b8372b29ac981a66dedc789d25f771ed6adcf34837891f16b56a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/get-time.md",
+      "bytes": 1223,
+      "mode": "0644",
+      "sha256": "3736c6f0e79dad470bb1d1d5f0d8e6852eedf2b8fe5831ad75a8aafae8d3cbd8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getYear.md",
+      "bytes": 1231,
+      "mode": "0644",
+      "sha256": "4b265336e1f930137a422e23f8828203f5163b0fb8d110cc158982707257b64e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getday.md",
+      "bytes": 1235,
+      "mode": "0644",
+      "sha256": "645bb206142a7517d788eb02084861ba792d7364d3e7038c79a61f3b46579fc7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getdayofweek.md",
+      "bytes": 1366,
+      "mode": "0644",
+      "sha256": "47c6474076bdb9d9b0061acf5caf162248e36813fbaab6777b137da2406bcd95"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getdayofyear.md",
+      "bytes": 1078,
+      "mode": "0644",
+      "sha256": "d833e27514ac8f428ddb6636e3e915ef4f52750b2663f8d0b636b3a2d0effc25"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/gethour.md",
+      "bytes": 1974,
+      "mode": "0644",
+      "sha256": "0814ba038d269ea388b7074fd24447b316a71e6ef5fab25eeda513ef09ffeb6d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getminutes.md",
+      "bytes": 1955,
+      "mode": "0644",
+      "sha256": "cc0c12edd72dc7305b9baaa01d9b97700fd33baba6b456a28c4034ed7ca2df75"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getmonth.md",
+      "bytes": 1209,
+      "mode": "0644",
+      "sha256": "27fb4752872d6ef693e2bc90495962ca5424e963e3b4422e292b1db9463cec1c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getseconds.md",
+      "bytes": 1998,
+      "mode": "0644",
+      "sha256": "6df044c5bc75ffa91a590a88ebcbf7d32e9a8217be41ac810f7741b8e2f52771"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/getweekofyear.md",
+      "bytes": 1605,
+      "mode": "0644",
+      "sha256": "2fbb752c10ee471d89463e3f0346c6ce5c7e2304abebf81e643525538ec4ef4a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/hour.md",
+      "bytes": 1936,
+      "mode": "0644",
+      "sha256": "dbfcdd877e5f5d6fe0085640e1ab81ef1661dcf53eca1e008f6879a76b9967cd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/hoursbetween.md",
+      "bytes": 1329,
+      "mode": "0644",
+      "sha256": "3c3bd9b8dfa43251536499765ae9ebd4c82bfa997d5619d32f5fab75fe350790"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/index.md",
+      "bytes": 5662,
+      "mode": "0644",
+      "sha256": "c5001a279562a25646a95e867985ab286e305c846a65096edb49335c0f05710f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/minute.md",
+      "bytes": 1998,
+      "mode": "0644",
+      "sha256": "a9c41d66ad90cc91b6d5e4cce0a1a170a97a636cc6c06e242afd103d8c223035"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/month.md",
+      "bytes": 1206,
+      "mode": "0644",
+      "sha256": "f8280c6e93ebaba4f95041077e40d79eae8d824eaa5bd4e5ef5cb6ac74518306"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/monthsbetween.md",
+      "bytes": 1327,
+      "mode": "0644",
+      "sha256": "bf3d227f9bae90a6544d8237ce2385157bb84082248276005c0ea39853a67f8b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/monthsdiff.md",
+      "bytes": 1316,
+      "mode": "0644",
+      "sha256": "7164e9c9ecb5dd309a7b4b953c7870ca1d88b0d93726e91074c0a4141c178340"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/now.md",
+      "bytes": 401,
+      "mode": "0644",
+      "sha256": "f6916b1eea67bc0707a84fe5ad0fbe849c6be41e712d8b910f09d9eb1b5bd4cd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/second.md",
+      "bytes": 2040,
+      "mode": "0644",
+      "sha256": "5b1181142c9f0effea2856b64059e55066752a5a35fde876462c24cec8cb7628"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subBusinessDay.md",
+      "bytes": 1906,
+      "mode": "0644",
+      "sha256": "a958bb638e701b93a34713f2b8d4375474ea2684f498df25c7ea1bb09daad884"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subday.md",
+      "bytes": 1281,
+      "mode": "0644",
+      "sha256": "39e27fed0608bf7b1964af01530c9dd95c768a1340edf2bf0338b9c959aeed0d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subhour.md",
+      "bytes": 1906,
+      "mode": "0644",
+      "sha256": "4a3dd36c37855c02c2cd0001b0b0baabd1e19c2c8bca8769d24ef812a0cf6b3a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subminutes.md",
+      "bytes": 1940,
+      "mode": "0644",
+      "sha256": "95fa5fedf55778b8e96a02e1b9bb4fb130f66b45bae81611a0fb03001e4824d2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/submonth.md",
+      "bytes": 1551,
+      "mode": "0644",
+      "sha256": "c65b2c98c7596ad88b28ed0d2ef4897441f17b1cbd1d76dc213cadb03b716ec1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subseconds.md",
+      "bytes": 1918,
+      "mode": "0644",
+      "sha256": "94c83ad62788017d0b7740a69eb2fa65566a6e939ad8c0139732b395e989601b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subweek.md",
+      "bytes": 1250,
+      "mode": "0644",
+      "sha256": "3f73b1c3d6564da855c2aaa94e21db5ab7b0f839984199e31eefaf23c9cdf14f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/subyear.md",
+      "bytes": 1305,
+      "mode": "0644",
+      "sha256": "fb305af99f5cc51c7a9dcc9ef229f7a5c445d294e350d56c799f7cfbc7b35e8f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/time-between.md",
+      "bytes": 1291,
+      "mode": "0644",
+      "sha256": "4b55b4c8f6ff00d2fb9a09c7d494a13626d50a3f6a7d1df265dc196bc2ab8183"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/todatetimestring.md",
+      "bytes": 2122,
+      "mode": "0644",
+      "sha256": "2a4d9935f6f74ae92b8b30bdc15d09f740ba181e3954f17062093875aaa225db"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/today.md",
+      "bytes": 413,
+      "mode": "0644",
+      "sha256": "9c57e6a4f3c7a7426211a17f45324782b9bb37a7cf87bd03f2fc2ebcac21e756"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/tostartofmonth.md",
+      "bytes": 1183,
+      "mode": "0644",
+      "sha256": "220f792635c2f75e766ebc9b1b8afc8f76ac5ae5aaf6f9ea0f83ffb2f5689846"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/tostartofweek.md",
+      "bytes": 1264,
+      "mode": "0644",
+      "sha256": "c3c65da71d6dd5d392b6ce1fcb7d1d39779dd1de9d81a42f65cd6b0bab30fa5e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/totalmonth.md",
+      "bytes": 1060,
+      "mode": "0644",
+      "sha256": "5f5282a35b3c3ffb435941f2ac9bc9b8f6365b19d267406f391ef94aef1b5b0d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/totalyear.md",
+      "bytes": 1406,
+      "mode": "0644",
+      "sha256": "bc04db955fa158de92b9cd7cdbd194d2468e60c434e3c07b4ee30a8079ced6b0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/unix-epoch.md",
+      "bytes": 2636,
+      "mode": "0644",
+      "sha256": "408d6083cfe910c8c1df956e16ed6865d438d92ae609b61f2ba348c620f92753"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/work-days-between.md",
+      "bytes": 1256,
+      "mode": "0644",
+      "sha256": "21bce60e76f511cd0b6ca4ca9f3ca829e63a618c947e1c9429c761f547f1a7e4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/work-days-list.md",
+      "bytes": 1389,
+      "mode": "0644",
+      "sha256": "03a641e047118213b23b49c5a6384933e599ff12de7d9f5bdfcc9a0dc70aea6d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/workday.md",
+      "bytes": 1763,
+      "mode": "0644",
+      "sha256": "f543ccd13e36d43f54cb83e28d41143e007986ae816daea22701982ce58381ea"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/yearfraction.md",
+      "bytes": 1021,
+      "mode": "0644",
+      "sha256": "c826e7a5b62b34270ad9963daba029839d081ccc276b8c9c08d42181127cb94f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/yearsbetween.md",
+      "bytes": 1146,
+      "mode": "0644",
+      "sha256": "fb7c42410888d19f21eb8238a3b297bbc54f09367f7c3e1afec22ea2fc496a17"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/date-and-time/yearsdiff.md",
+      "bytes": 1262,
+      "mode": "0644",
+      "sha256": "066e66002918fa00d58f664184e307dd5e24401bf2202ba58902b0fec0718ea3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/index.md",
+      "bytes": 1135,
+      "mode": "0644",
+      "sha256": "1c2aa4bf0c211e7f0c0ccda4eb252aa8b34d2690729191161c9ba58934017721"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/add.md",
+      "bytes": 899,
+      "mode": "0644",
+      "sha256": "203b11ee6958f17dca93331bd3f093067fa7aa3f791fee49f5b04df7d8907283"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/addall.md",
+      "bytes": 668,
+      "mode": "0644",
+      "sha256": "b24bb25015434faed335569ab8c8813051ee850fe0463d357f58ba01ff6a634e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/clear.md",
+      "bytes": 459,
+      "mode": "0644",
+      "sha256": "6cb38c08d4fac79a9a16575d5c263663c0996e731d372dcdcd1c8e403df7f851"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/contains.md",
+      "bytes": 1221,
+      "mode": "0644",
+      "sha256": "9cbe3925ea8065fcdf2d8802016b03fb6ae20a635497cf5be9daa31621f70a10"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/distinct.md",
+      "bytes": 598,
+      "mode": "0644",
+      "sha256": "54c22b1bccf8a9a3373f54847245e86b1d76609847f814491c20a06a24ce8036"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/for-each-element.md",
+      "bytes": 1590,
+      "mode": "0644",
+      "sha256": "9e7e62009e2d694767a83843adb73009881edb713f1434aa82e5691661bbb367"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/for-each-index.md",
+      "bytes": 790,
+      "mode": "0644",
+      "sha256": "e27d254ae7d226a397246b943fc095769b96f264ed9d159b1ee098834bcbb136"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/get.md",
+      "bytes": 911,
+      "mode": "0644",
+      "sha256": "2ddb3704a0c797d76836f73917261eda402e30b107a56655e674375ccd793c26"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/index.md",
+      "bytes": 1690,
+      "mode": "0644",
+      "sha256": "9c5b965ca27a55360d0d7a815d0e40ee32652a0687a15b03529e33495998b664"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/indexof.md",
+      "bytes": 842,
+      "mode": "0644",
+      "sha256": "1756d22a5ee9cd3c6ec5f146aa9f29bd34c3651c7a239bdca75e4868389983f4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/intersect.md",
+      "bytes": 801,
+      "mode": "0644",
+      "sha256": "368926412d34870be5830f426ea5a2d28e3084771c3706756d7457fa07c73e46"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/lastindexof.md",
+      "bytes": 870,
+      "mode": "0644",
+      "sha256": "c8bd563e523f340e2dd0b9287ba37a9adbd4713d39bc56c26a133b19cf0c4299"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/remove.md",
+      "bytes": 925,
+      "mode": "0644",
+      "sha256": "d9c9f9f07dee9ca6621c48e0dc1743a6961981d43e62f646471d66e5d531eba6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/removeall.md",
+      "bytes": 742,
+      "mode": "0644",
+      "sha256": "e1636b49c6b5267ed0f45e06b5793adf1da8e4d128b1b146a8b7c866135220e8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/removeelement.md",
+      "bytes": 833,
+      "mode": "0644",
+      "sha256": "2ab40e64e7b446404bbb5ecd4e3c3502a8a26ea6bf8b5ac463a1ffa664b98cce"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/size.md",
+      "bytes": 546,
+      "mode": "0644",
+      "sha256": "8863783b2c9139027ce5163f3b64ba14368a46e02e038d8367bcbe103d485846"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/sort.md",
+      "bytes": 1081,
+      "mode": "0644",
+      "sha256": "e390b2a14d00a8f74a7ff0b1adbf0bdce4f7dd8ef6abbea95b7d1e6caa443487"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/sublist.md",
+      "bytes": 1007,
+      "mode": "0644",
+      "sha256": "3f2c5eecc8bea83513404450f7f642d31a4e265b0e025f8028999bc33803829e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/lists/to-list-string.md",
+      "bytes": 638,
+      "mode": "0644",
+      "sha256": "749c2d5090bf70ce95ce3e2a4af26ad7a40f2823902541b940281e5c8c902c84"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/clear.md",
+      "bytes": 514,
+      "mode": "0644",
+      "sha256": "eec2a057645cb90f6c53ade9a0d409cc143748eb6b9b39f116e56a1161a37e98"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/containkey.md",
+      "bytes": 850,
+      "mode": "0644",
+      "sha256": "f9fab056af3e1adde5eaef57e081501326121cab701ae2cbcb3b4b4fef984cec"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/containvalue.md",
+      "bytes": 871,
+      "mode": "0644",
+      "sha256": "4db31c29330fb029bf509d11a96c6f741d32f4f55612998bc1f5508d19adf9c8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/get.md",
+      "bytes": 877,
+      "mode": "0644",
+      "sha256": "5febe67f91586386f33163aa842786e673dc984d9612cf9362954baaa1678669"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/index.md",
+      "bytes": 979,
+      "mode": "0644",
+      "sha256": "30ce2083aee3fa0510fd2b7733024f6f5b09f402b46069e198357a39d881fc1f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/isempty.md",
+      "bytes": 1006,
+      "mode": "0644",
+      "sha256": "9864af9f221030d6d282e28257e7abb3138d60698ac4647bf8d6c45cff419179"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/keys.md",
+      "bytes": 845,
+      "mode": "0644",
+      "sha256": "39268576df2826669b084771ad97fe4c80c99d8133185d1ba26d143270720a2f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/put.md",
+      "bytes": 786,
+      "mode": "0644",
+      "sha256": "da232e4e2b30dbd8fa41443170c4a0f0ff6a2154189533750c44542648e597b0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/putAll.md",
+      "bytes": 900,
+      "mode": "0644",
+      "sha256": "836da613e4359f019ae30f8caee6957ae028f88266ea97d4739ac25704a2b1a1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/remove.md",
+      "bytes": 710,
+      "mode": "0644",
+      "sha256": "01fc2e519c30168485629b31b0498a98ca9f317dbf8fc04546f55b517c361ce2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/maps/size.md",
+      "bytes": 561,
+      "mode": "0644",
+      "sha256": "733ae56acd369266e6fd5c6a7c670deadde900e48945fbc2264715df5de6749e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/abs.md",
+      "bytes": 669,
+      "mode": "0644",
+      "sha256": "46a15cb724e05076329d46778befbced91f92351f065d4c8e328e9a93271a4ce"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/acos.md",
+      "bytes": 671,
+      "mode": "0644",
+      "sha256": "3b0b531a583a38091433d54f64959dc289ebb63e2844af87fdf2cf09ea356acd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/acosh.md",
+      "bytes": 744,
+      "mode": "0644",
+      "sha256": "2d267b4ac2b8927ec68f27d2429d5ecf949ebe1df98da8756a27cb43328be1be"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/asin.md",
+      "bytes": 679,
+      "mode": "0644",
+      "sha256": "8959aae6a79dff75bb51fb6f4480ddc7e767aa78ad4de6b85b9d91b317eb4bf1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/asinh.md",
+      "bytes": 714,
+      "mode": "0644",
+      "sha256": "89095ccd0ed66554ae9cd28e2b22d339148d95c6c163eb38e861ee7d8ee94ed7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/atan.md",
+      "bytes": 699,
+      "mode": "0644",
+      "sha256": "ddd124f64b56ba67967a0db50c2eda5f5166fc9adc79aee402faa31cf9abc512"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/atan2.md",
+      "bytes": 744,
+      "mode": "0644",
+      "sha256": "8d56d338616e6ff66806f3be430cd0dc659c883c7ca228e7c48d8d4a0137cc1c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/atanh.md",
+      "bytes": 685,
+      "mode": "0644",
+      "sha256": "318f1352ad89bd402f796e5efdc2de7a4da4f291bb406160fbac8052723e61fc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/average.md",
+      "bytes": 1063,
+      "mode": "0644",
+      "sha256": "48ea8b14c4fe3a92c3bd9e17fab506af68ce68d18a45fb191ac3ba1c488fb62d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/ceil.md",
+      "bytes": 742,
+      "mode": "0644",
+      "sha256": "a2612f413f105a38bec746939e6d2f9c529e616dc7a49f694ce72a4bb6aff112"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/cos.md",
+      "bytes": 755,
+      "mode": "0644",
+      "sha256": "2199979b188e8fd09b47549420cf9c74ad4fe1019018ab0452a86ba0a5a123aa"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/cosh.md",
+      "bytes": 762,
+      "mode": "0644",
+      "sha256": "02e608899a4aad4301826b305314bfcd87133e25fc2000d64a15191dd8777c48"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/degrees.md",
+      "bytes": 911,
+      "mode": "0644",
+      "sha256": "9e71456f3b12261e4063d16a2e26b725540cad3f3e2c2d1aa89d3ecf4a28f5d4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/exp.md",
+      "bytes": 879,
+      "mode": "0644",
+      "sha256": "11caaaad222af440dc1d00bce43aa96fd63097e115013c013b6994e95e098507"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/floor.md",
+      "bytes": 732,
+      "mode": "0644",
+      "sha256": "45e1c3dda808cf0c7277d75b152700b7e9729c25c7f86c62fce8dcfa1bb314b4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/frac.md",
+      "bytes": 821,
+      "mode": "0644",
+      "sha256": "43896db249f9c24e0418d2a2a54647de6be858860ba4090032d37ec7942ff201"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/index.md",
+      "bytes": 3216,
+      "mode": "0644",
+      "sha256": "5571273ceb01952bf11b5260478ec96a1ed705b4860f58d2199e7009bfe5499a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/is-even.md",
+      "bytes": 809,
+      "mode": "0644",
+      "sha256": "aa4549e91c7472c49c52ced163aff2c86438ea42f18556d18b98a60350b4d199"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/is-odd.md",
+      "bytes": 769,
+      "mode": "0644",
+      "sha256": "6a78435917d6a5f3c193732be7509e6126ce19ae317461a9be32d9d20220e745"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/largest.md",
+      "bytes": 711,
+      "mode": "0644",
+      "sha256": "449bf33c3249fbbcf730d6990a3904e215a3f9ae201f714597f9859a670e5f2b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/log.md",
+      "bytes": 799,
+      "mode": "0644",
+      "sha256": "eb4076d517846edd0366bbabe420b3c2359d4fc8cb663c3dd984021907905868"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/log10.md",
+      "bytes": 834,
+      "mode": "0644",
+      "sha256": "5b649caaf476bad94e1ce49d4bc4cf9bf49ed70e5b8b2702b0d4015182932c4e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/max.md",
+      "bytes": 679,
+      "mode": "0644",
+      "sha256": "c51674139728863b7212e6c8616c9f8d887da1aa98b86391a0c035a8b438e71f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/median.md",
+      "bytes": 862,
+      "mode": "0644",
+      "sha256": "0f1aee8cf8140965e0d2f31d7e3bbc5b1d4d4545b67205322cef00cea4bfe1e8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/min.md",
+      "bytes": 685,
+      "mode": "0644",
+      "sha256": "a4f7b9a62b903ec687a6d7bbaf7a676cbdd140a123c858b6f10f3b0f3b8ba0d7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/nextWeekDay.md",
+      "bytes": 1664,
+      "mode": "0644",
+      "sha256": "5c8b269da591f48b3a296702185db2bdae886bb7a175955d04df68b7e08326a7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/nth-largest.md",
+      "bytes": 1055,
+      "mode": "0644",
+      "sha256": "1a79a59fab806f823deb700d22657c083989b694b8ed1a14aeed006bf968274f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/nth-smallest.md",
+      "bytes": 1099,
+      "mode": "0644",
+      "sha256": "0c2fcb74b24003edbebbfe637539d7aa207eae3e4a8e2e5525ae88aac0d10cd8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/percentile.md",
+      "bytes": 1370,
+      "mode": "0644",
+      "sha256": "0b0b3b5e2a3e87d5b268791feae50962f970a768d96d311e856a0c1d96ea8262"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/power.md",
+      "bytes": 942,
+      "mode": "0644",
+      "sha256": "7bea2ca9a41e10099ad61b377d40e55825d393941dfdb9aa6c6cfe0a5be58518"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/previousWeekDay.md",
+      "bytes": 1888,
+      "mode": "0644",
+      "sha256": "3b7baa430f40b998bc0c217217c317fb5af271f937ff3770030b35a0d84de865"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/radians.md",
+      "bytes": 711,
+      "mode": "0644",
+      "sha256": "b9a5d6fa9672634b2d2d9de521992d7e9c82cb30013abc51963c6c93007c386c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/randomnumber.md",
+      "bytes": 1447,
+      "mode": "0644",
+      "sha256": "47abbd479b3d797a5deebe5e95deed53e996c4a99c6a730968daf8930b80e423"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/rank.md",
+      "bytes": 1541,
+      "mode": "0644",
+      "sha256": "173f84776de247b0975079dc6a52a85cea457dc3c334e85464dd67889424e559"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/round.md",
+      "bytes": 2462,
+      "mode": "0644",
+      "sha256": "09a1cc1bae71e2b58d0f4a06021e0faf04c6e71d3ece42460f2316005a0a398f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/signum.md",
+      "bytes": 792,
+      "mode": "0644",
+      "sha256": "174b723a5da9e0a671c9a12396826075b03da08d5764462c3f06c464455e2dd2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/sin.md",
+      "bytes": 711,
+      "mode": "0644",
+      "sha256": "641593b9800770295b563ae075780cd153da988a05bd7fde8781f2b57a4492a7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/sinh.md",
+      "bytes": 717,
+      "mode": "0644",
+      "sha256": "b279003f70d833c594203bffcbeb8267a2b79fdc1a9f69da121e528ffcaa1939"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/smallest.md",
+      "bytes": 790,
+      "mode": "0644",
+      "sha256": "2d43b730727680e48a3daf07959249536d3a3649eacddd2c7bbbef3cc25cbc39"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/sqrt.md",
+      "bytes": 803,
+      "mode": "0644",
+      "sha256": "1ff6d706b32140ccd775b0ad7dabafdc5ce5d6bd6b2941f964ad9b25f51327fc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/tan.md",
+      "bytes": 749,
+      "mode": "0644",
+      "sha256": "bd1f16accfeed561b241b857e8d752e286a18f080b74942e181d5dcdf31c9ca8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/tanh.md",
+      "bytes": 730,
+      "mode": "0644",
+      "sha256": "4c264f9aa57121b0f7cb9e765ca6b6e98b54a10a10231c2b65caa8b20177793d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/tohex.md",
+      "bytes": 746,
+      "mode": "0644",
+      "sha256": "d8885601cd109308a08e1a30967aa90102b32ac91996f7244e9209f16423f773"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/towords.md",
+      "bytes": 2066,
+      "mode": "0644",
+      "sha256": "464c880cd6de8a89ee753693132d245db9b7643719fad65fbad7e929ab68e956"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/numbers-and-math/truncate.md",
+      "bytes": 1389,
+      "mode": "0644",
+      "sha256": "1d96bf5ba5f2369e71fe443c4101acb80c478bf521f1b37c90e2db503199ad77"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/concat.md",
+      "bytes": 771,
+      "mode": "0644",
+      "sha256": "bb507f27a2ad3d9e68ab3a164b8a5d294429115d0a01abb4acd7337b3bd39e02"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/contains.md",
+      "bytes": 1045,
+      "mode": "0644",
+      "sha256": "5ea2324fc0d32a44a98d9dfc9b8c64aaccf6f48ff501b4df31e7e9454582d1ae"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/containsignorecase.md",
+      "bytes": 968,
+      "mode": "0644",
+      "sha256": "fcdc782408ec21d84f270fa047d6cce4402937dcf6d7180f30e81b8ae67252d8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/endswith.md",
+      "bytes": 1036,
+      "mode": "0644",
+      "sha256": "17dec0c7051c1f9dc7f47672036b826226d69e390523250706f6905c581d215b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/endswithignorecase.md",
+      "bytes": 991,
+      "mode": "0644",
+      "sha256": "41d073ace1488643f54a449ab2503930587900048ee5f6ef88c10091abc96432"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/equalsIgnoreCase.md",
+      "bytes": 988,
+      "mode": "0644",
+      "sha256": "65e9db46484a6c93e013d52ed5a40fd0fcb47a102640af7736680b45c93f0689"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/find.md",
+      "bytes": 1166,
+      "mode": "0644",
+      "sha256": "315d3263ad030efc4ed555c233e6dec31ab87253bbd3d016444d1fc41d9c686c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getAlpha.md",
+      "bytes": 784,
+      "mode": "0644",
+      "sha256": "ef3138a69253367db8fb8bf38067ad72ae631b48a433f2dda0220e6a63dfdc9c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getAlphaNumeric.md",
+      "bytes": 832,
+      "mode": "0644",
+      "sha256": "73776056ffe82a6b13a1786a777961f5210e3ce1ef01d7428f902faaa7b71a24"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getOccurenceCount.md",
+      "bytes": 1051,
+      "mode": "0644",
+      "sha256": "760013e11ffa6516415674507c63b0dcc90d196304040e9d419a5700a5952b45"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getPrefix.md",
+      "bytes": 1156,
+      "mode": "0644",
+      "sha256": "885f96cafeab97475095dea6acbe23f9430fca4b763fd775e76d1853723ce30d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getPrefixIgnoreCase.md",
+      "bytes": 1162,
+      "mode": "0644",
+      "sha256": "585a0d4ab4e9e2414e34963673bdeffdddf68f7359c9854b79c6cf4528233ba5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getSuffix.md",
+      "bytes": 1056,
+      "mode": "0644",
+      "sha256": "5ecea47b6e8c252125134d82dc78fe770242bc2a09655ecc571570c5a0f38869"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/getSuffixIgnoreCase.md",
+      "bytes": 1112,
+      "mode": "0644",
+      "sha256": "51936b7fcf3dd6b88a95c8194475c714c290f53142d0369cceb570e9fc597d2d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/hextotext.md",
+      "bytes": 672,
+      "mode": "0644",
+      "sha256": "ca52c850f0d2871ee5d139fb9e455a7a3125102a15d8f38cc35cf0c58fc39516"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/html-decode.md",
+      "bytes": 838,
+      "mode": "0644",
+      "sha256": "433a0e64beb050858f1278ae8a495b5e6ac87ded6e5e51c23b3e82a23f35de6d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/html-encode.md",
+      "bytes": 848,
+      "mode": "0644",
+      "sha256": "913ee66f443030af2f978332d28f27d702b215e3a421e9d143e9ae004f947665"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/index.md",
+      "bytes": 5598,
+      "mode": "0644",
+      "sha256": "f4e404e6c0e1cef552f3e478dd7c52dea0b328fc7d51704d00346d022c63ed35"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/isascii.md",
+      "bytes": 1079,
+      "mode": "0644",
+      "sha256": "2d53d1ab8a1573e4095dc10f006fb54c11816ea689e2c069102d97599e17214f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/lastindexof.md",
+      "bytes": 1080,
+      "mode": "0644",
+      "sha256": "eba8087b03d4ce490f7c7022d8ca58c1763237202231a043d5497f718ddaa93f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/left.md",
+      "bytes": 981,
+      "mode": "0644",
+      "sha256": "188894fb8809120128ad48f1ffa379d57a4dc59d0bd9217c9de3bb65487b39c0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/length.md",
+      "bytes": 783,
+      "mode": "0644",
+      "sha256": "4aab5bf8d5b9f75438f348bb998ef7903be54a79cd541061094c3397a84d2c85"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/ltrim.md",
+      "bytes": 743,
+      "mode": "0644",
+      "sha256": "5334f73ce8d034acd01161b599803fbb28ef7a0e91bcb767252218c7f69ed4bf"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/matches.md",
+      "bytes": 1101,
+      "mode": "0644",
+      "sha256": "7a9ecf360733f49b215d4686a144ab1e324bd1ba45f45f3a7dac59e59560020a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/notcontains.md",
+      "bytes": 1742,
+      "mode": "0644",
+      "sha256": "363db78a6d8888a8c921c7df8bed7c58aec8d806900dddcd9a44d7d79be2964b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/proper.md",
+      "bytes": 665,
+      "mode": "0644",
+      "sha256": "ff70fd5a6f490ad224a9dff035049431e97ac4a4fd469e41be642646556d56dc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/remove.md",
+      "bytes": 918,
+      "mode": "0644",
+      "sha256": "3b785c21d7f22d39b9767c34aca919eaa5173d286a3b4e9f24c776cf1053d6ef"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/removeAllAlpha.md",
+      "bytes": 884,
+      "mode": "0644",
+      "sha256": "af5aa6a6d4f4cd88a76d33e59f55a56361792c5cf099d561753da8afe1076ace"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/removeallalphanumeric.md",
+      "bytes": 972,
+      "mode": "0644",
+      "sha256": "dba0d9990bcad55836e995cf71169880997b2ef99062e734a2dbc4f018e736a8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/removefirstoccurence.md",
+      "bytes": 1072,
+      "mode": "0644",
+      "sha256": "da717a332884cf835b499aa9cdb60b8e86072afd235d883cd292ab2c5689ba6b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/removelastoccurence.md",
+      "bytes": 1135,
+      "mode": "0644",
+      "sha256": "74a8b48267b8189e828871c6bac4885fa270ae1f1aa294c10908529e3281d9b9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/repeat.md",
+      "bytes": 909,
+      "mode": "0644",
+      "sha256": "79d2c476f20fd15b7195cd59182d4b0fbcb95926e72f251ece186b45e9776f1a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/replaceAllIgnoreCase.md",
+      "bytes": 1870,
+      "mode": "0644",
+      "sha256": "90b8046800d1856e2bb9be6bdd80d0ce8d42a0a4125798d146a50a22b9c50ec9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/replaceFirstIgnoreCase.md",
+      "bytes": 1837,
+      "mode": "0644",
+      "sha256": "544f4713b108a218c9202b134bc38edcbc303fd7507abf0d2a33093740edc108"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/replaceall.md",
+      "bytes": 1795,
+      "mode": "0644",
+      "sha256": "64245a20cad975c32e4b9c185a58ffaf66a538ac593037ef47ec2d89371698e9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/replacefirst.md",
+      "bytes": 1984,
+      "mode": "0644",
+      "sha256": "7403040a6add69dde9e6cf7fa52dcbf08f6118827b77255a814483e206ac1515"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/reverse.md",
+      "bytes": 1039,
+      "mode": "0644",
+      "sha256": "6268db922027de22a00bec17daf9ea0ec971bcd67a6945e12ada58c7ed07bbf0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/right.md",
+      "bytes": 837,
+      "mode": "0644",
+      "sha256": "7415a708d450b55e776d5530d1b6a7cf348ee4b17a8ad29c7a67b28e3bf1f660"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/rightpad.md",
+      "bytes": 1043,
+      "mode": "0644",
+      "sha256": "0d9092969f29bd357a3174bc2932be671062c649bec910885129253761bbabf9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/rtrim.md",
+      "bytes": 755,
+      "mode": "0644",
+      "sha256": "2f95586fa8fd75a43a12f2148bab6f4c9edd2d1faa01ca8a2b0f9924e6930ad6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/startswith.md",
+      "bytes": 1077,
+      "mode": "0644",
+      "sha256": "e90a08c62e28b944ab30a14c3be6ebccafa59bff7e2deb25cf13a3666cb325db"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/startswithignorecase.md",
+      "bytes": 1018,
+      "mode": "0644",
+      "sha256": "1cad52ce9c33cf09939da04d91f92541c1fc588424865b765b7ffa8f540ffcb0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/subtext.md",
+      "bytes": 2377,
+      "mode": "0644",
+      "sha256": "04db2497000cf8d8ab3c8b6959b0c2d22214fcf1763c4f0ad4a501e025457446"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/texttohex.md",
+      "bytes": 670,
+      "mode": "0644",
+      "sha256": "b4897973db177a6889c2eec212089d9ebb7664d1072fcf1506d2f05ae46e96c4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/tolist.md",
+      "bytes": 1031,
+      "mode": "0644",
+      "sha256": "369bbd1955949e69ec427769a5b23940cb40d46e794a304de22d49decb6d4be2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/tolowerCase.md",
+      "bytes": 881,
+      "mode": "0644",
+      "sha256": "c3d458076f3cfc3582512dd10ac8bef08e258128cac9ebcc943b67acc4ed68ee"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/tomap.md",
+      "bytes": 948,
+      "mode": "0644",
+      "sha256": "3ce7e8654012eef6ce2bcd302c6a233a383c52406db2d20a622fdc6da7807159"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/touppercase.md",
+      "bytes": 897,
+      "mode": "0644",
+      "sha256": "8a874e3163852b2a092bedeced52c541f141d61bc564f887e41c9440c0540453"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/trim.md",
+      "bytes": 702,
+      "mode": "0644",
+      "sha256": "290f81f9d1ee7bbabfb8141699da5555fb6da998798d60134168abce8d66d041"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/xml-decode.md",
+      "bytes": 758,
+      "mode": "0644",
+      "sha256": "59bfc83459f3f48a0dff9436a7b90eb549afb31ada38268396ce649fba185131"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/built-in-functions/text-and-strings/xml-encode.md",
+      "bytes": 900,
+      "mode": "0644",
+      "sha256": "e852743ff7982a98555d480c869fa2f30fb8001e238d286d768b7f262ab29fea"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/categories-summary.md",
+      "bytes": 1809,
+      "mode": "0644",
+      "sha256": "1e508b82da7d81cd09c85a99edf3e78bb153e3df6383e0d08f01993af8dec9fb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/creator-form-fields-and-attributes.md",
+      "bytes": 7697,
+      "mode": "0644",
+      "sha256": "a6098df0d2c5bb66955a93bb8cebf081585acd695e04f83c7c30cf6ebd30e304"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/boolean.md",
+      "bytes": 605,
+      "mode": "0644",
+      "sha256": "08f457d842f332d23b622521412abc8f10db163e2a7c6eadfd5525179e51c5dd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/collection.md",
+      "bytes": 1664,
+      "mode": "0644",
+      "sha256": "5e258c7a15af580a4b7b16dd721ba7f57527dda85d78987c4c682544e0ec9cd9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/date-time.md",
+      "bytes": 2015,
+      "mode": "0644",
+      "sha256": "fb29da4b4fe84e0241ba4970c2d32e7726a081d4f704d8baa3cc54e0505308be"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/file-data-type.md",
+      "bytes": 1713,
+      "mode": "0644",
+      "sha256": "fd781cab7f986ac4700a9e52eaec798421f60697ff57c95a9accdce25700bd15"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/index.md",
+      "bytes": 2595,
+      "mode": "0644",
+      "sha256": "06cc2f4db1db8c380447a34fc94e0f3b90b05d889656eeba5028573efd90dd4e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/key-value.md",
+      "bytes": 941,
+      "mode": "0644",
+      "sha256": "aee755ceb74e145dfe97585bf6fd97a3f686185892354f912fa9fc1233d07e2c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/list.md",
+      "bytes": 1564,
+      "mode": "0644",
+      "sha256": "305946a69f8dbe54f8aaf4909fa199e6a63d12f5cef33ea540b2a326e235b17c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/number.md",
+      "bytes": 1213,
+      "mode": "0644",
+      "sha256": "860a4860cc6b3606d15e94a728f7cd5749ef817f7cc2a7ed292a1329f01f5abb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/text.md",
+      "bytes": 822,
+      "mode": "0644",
+      "sha256": "3cc3728936e0d17855f274478500efa03fc6424211e43e1fb36fb4dc9aabc344"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/datatypes/time.md",
+      "bytes": 1640,
+      "mode": "0644",
+      "sha256": "90ac80a92a22c3a7b734d5d144aeb5019b62f2da52f36904e59508ab6d177669"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/index.md",
+      "bytes": 905,
+      "mode": "0644",
+      "sha256": "43ab5ad9263771c4fae002a9510b2a76cb489f07299877a232dd072bab3e1f1b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/operators/arithmetic-operators.md",
+      "bytes": 747,
+      "mode": "0644",
+      "sha256": "2028f6d2349e3e92b61864b5e91587e59fa238376ac89a96f3db66d4da996b6e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/operators/assignment-operators.md",
+      "bytes": 846,
+      "mode": "0644",
+      "sha256": "8ea41de6256b1502be67851df04b3e17cf58e8b59e327d80f394202f66ecdc81"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/operators/conditional-operators.md",
+      "bytes": 5844,
+      "mode": "0644",
+      "sha256": "5fbf2c1cc1541260cef29dafb78f74ae9a0760ec7148c5813b32d31c24811fd2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/operators/index.md",
+      "bytes": 648,
+      "mode": "0644",
+      "sha256": "a15d1d92749a20f7c2d44d99e8f84c2081b40e216f9a3f20c91a239e70559471"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/break.md",
+      "bytes": 1115,
+      "mode": "0644",
+      "sha256": "f54bc6e0fb488297cbebc07664fd1f6ecdcece729c70f174517aae65bc197332"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/call-function.md",
+      "bytes": 4400,
+      "mode": "0644",
+      "sha256": "e6534577f312f5f5753d12c61e2e82e05b0dac203b78cb05587a73c88f78cb39"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/conditional-statements.md",
+      "bytes": 2771,
+      "mode": "0644",
+      "sha256": "0becf985987b515c91f01ff48e983db0138f7e8ef1cf1dc35b29543669caea91"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/continue.md",
+      "bytes": 1135,
+      "mode": "0644",
+      "sha256": "aaeb2db9aa06db62582813aa5950dd5965e78e6350ebca296b8a282966a54990"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/ftp-task.md",
+      "bytes": 1854,
+      "mode": "0644",
+      "sha256": "18dde3260617d428ba1c8f872d31905ceb763ec800d79fa5fc1429a35e51550d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/index.md",
+      "bytes": 1464,
+      "mode": "0644",
+      "sha256": "bdf03e3ebd2866331ef2c9a0757e7ef78dcc9a5c675b74fe97f48ca7e1729490"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/info.md",
+      "bytes": 1692,
+      "mode": "0644",
+      "sha256": "900800d83a89da5c60c419a57067f29ee99d5cfe024617d135e4f8fff2bae2dc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/pushnotify-using-deluge.md",
+      "bytes": 1303,
+      "mode": "0644",
+      "sha256": "1f4aa0e2b0edaa87e805e78898d4d53547ab7f0cc802a77503225074c93a9443"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/return-statement.md",
+      "bytes": 883,
+      "mode": "0644",
+      "sha256": "28c885d0334c46a8d7af19fc65f6535d50b0aeb5c31a6fc6905a606ca55e4ba1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/send-mail.md",
+      "bytes": 2743,
+      "mode": "0644",
+      "sha256": "156252067521f2b2753826ce97bf195517e021bbfdfb2d75d53faaa18edac177"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/send-sms.md",
+      "bytes": 1373,
+      "mode": "0644",
+      "sha256": "0e422642081c1d0f0b16e60da4ab9a1e74a333b186a49744f9838f3d0391feb5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/set-variable.md",
+      "bytes": 1628,
+      "mode": "0644",
+      "sha256": "84509e76fd4e80aea87467ee43699d0811d57e634d7f58c0bacf85c6244b784a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/sftp-task.md",
+      "bytes": 1839,
+      "mode": "0644",
+      "sha256": "7e68149e764952dd64c2a294e761d3d1e088f10663a5dbded8b38f2ba240e142"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/success-message.md",
+      "bytes": 991,
+      "mode": "0644",
+      "sha256": "c54809c7b67cf96a1fba65a54941e7172c3939901214a994de0bc7122c2f0fe4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/statements/try-catch.md",
+      "bytes": 1677,
+      "mode": "0644",
+      "sha256": "1a6d09d6a10b0d27c29ba8373ca2452f61af237c3b2e4dc2b7f7f1fe3f35e3fd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/core-language/zoho-variables.md",
+      "bytes": 2339,
+      "mode": "0644",
+      "sha256": "8efab70e079a9e2fc4b51d84a32dd9efd936fbd6f0f0e202867714311cd5c19c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/creator-blueprint-tasks/blueprint-attributes.md",
+      "bytes": 1833,
+      "mode": "0644",
+      "sha256": "a57e00b5465246d40a44d2b95799e03837f25da15e19dc62a0e33f39f4531e21"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/creator-blueprint-tasks/change-stage.md",
+      "bytes": 2337,
+      "mode": "0644",
+      "sha256": "9ce722d6f9944109c891a03029ccd5de6b1623fda0c586f9dc39f9d95694df99"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/creator-blueprint-tasks/execute-transition.md",
+      "bytes": 2617,
+      "mode": "0644",
+      "sha256": "9641ec10676179f7ac8af67bec228cb3bf22ea82b42912dce8184fbda6624c9f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/creator-blueprint-tasks/index.md",
+      "bytes": 451,
+      "mode": "0644",
+      "sha256": "e8075bd87ded71d84c8e928f93239711eb63e63c06892800fb39c2ae12103a8c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/accessing-form-fields.md",
+      "bytes": 4340,
+      "mode": "0644",
+      "sha256": "87003ae8be2027351b592d757334573b7750f837a963bc2adab9a6bee3e19c3d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/add-record.md",
+      "bytes": 5581,
+      "mode": "0644",
+      "sha256": "5a098ff394f8549295582d93c7aa36d9445ab51338731d4e29c4121cd60cd167"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/aggregate-records-count.md",
+      "bytes": 1746,
+      "mode": "0644",
+      "sha256": "d637cbcfd3efb20b09c145c673cd04941238326c545dcae493432ade074d0211"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/aggregate-records-distinct.md",
+      "bytes": 1309,
+      "mode": "0644",
+      "sha256": "9696d150f7abdc9542ad2f76c86ecc4db1559d162e939eeadcba364906f90eff"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/aggregate-records-min-max.md",
+      "bytes": 1655,
+      "mode": "0644",
+      "sha256": "ca07a43cec2c246c653664f274938008dcc0eb9f81dde96fa029113dbf6292f6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/aggregate-records-sum-avg-median.md",
+      "bytes": 2034,
+      "mode": "0644",
+      "sha256": "d2f9faffa885c3b29d672add1991860e4620095ee40d4236cd5aa6c07f7c57df"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/delete-records.md",
+      "bytes": 3152,
+      "mode": "0644",
+      "sha256": "6403e693d67037762534e0e16f7db4134ab7f9eb923947df7f6e0c4095a8d9ce"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/fetch-collection-records.md",
+      "bytes": 7588,
+      "mode": "0644",
+      "sha256": "920a2d6b03b913727ea003953978567cfc508e1510f417d779f39a058e10984c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/fetch-field-values.md",
+      "bytes": 3229,
+      "mode": "0644",
+      "sha256": "283680d4128cf13b4981e33b2c97b359120a51d131da6842f3e18d4e85edb809"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/for-each-record.md",
+      "bytes": 5157,
+      "mode": "0644",
+      "sha256": "6cf44a2c08afbc7610c36e2a67a3967d71bd7f4dc1efd506e774cf2adfd156b3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/getfieldnames.md",
+      "bytes": 1167,
+      "mode": "0644",
+      "sha256": "ac83e902e084164342c4a5649b1a24277bfd14abbf84bc4373ac99d9b4d9188d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/getfieldvalue.md",
+      "bytes": 1409,
+      "mode": "0644",
+      "sha256": "5ccf1d49be30446943a50a36d2af50cf884b3b528d12aa7e703dfb1f26af636b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/index.md",
+      "bytes": 1872,
+      "mode": "0644",
+      "sha256": "374f445cc228f886f1c5dc4cce76594657ffa6852b59931a73328ff3dee600b5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/subform/access-subform-fields.md",
+      "bytes": 2482,
+      "mode": "0644",
+      "sha256": "5d4365e6d642b13aff7f2d8ff720890cc5a4bd8b11e5d1f937ebab96c1c012c5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/subform/clear-subform-rows.md",
+      "bytes": 1799,
+      "mode": "0644",
+      "sha256": "8b1843e0733e37b40e81dc9ad946f31c4e9552c9882d05cdc10b210f45aac7b1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/subform/index.md",
+      "bytes": 419,
+      "mode": "0644",
+      "sha256": "36928c39dae62db2a247b90e1614e16714d82ea45a4eae3b1e52c10e666b0b22"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/subform/insert-subform-row.md",
+      "bytes": 3218,
+      "mode": "0644",
+      "sha256": "9da1c57a6b26105f699e1aa6cb5bd44704401cb5af306b765e1ba55c35b8770e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/update-multiple-fields.md",
+      "bytes": 5072,
+      "mode": "0644",
+      "sha256": "631e8f9bd39ba168cd8f2788e95005e4dc3c989a680c80615dc3a7c7b4a98615"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/data-access/update-records.md",
+      "bytes": 5809,
+      "mode": "0644",
+      "sha256": "238bea07281e3e3797a074757b80f664b156e1018cd3c2a18b0c2c595ed7c386"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/aesdecode.md",
+      "bytes": 949,
+      "mode": "0644",
+      "sha256": "f3649bef9715e57288abed0a745c9048aa90621098816f829ab55750942b4621"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/aesdecode128.md",
+      "bytes": 1217,
+      "mode": "0644",
+      "sha256": "d295a8190ec1d5e730057a955a0356f2504eb250288a20d8a6f40b42b0ec2215"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/aesencode.md",
+      "bytes": 970,
+      "mode": "0644",
+      "sha256": "aaf908e2d04d6bae77aee1496449222efb44cbd0542c6f71a218dc7d30ec3dd5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/aesencode128.md",
+      "bytes": 1326,
+      "mode": "0644",
+      "sha256": "caf79e79b99dae82c2bd49f03cb30c810e243cbc690359330f42d91058a1ea78"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/base-64-decode-to-file.md",
+      "bytes": 1029,
+      "mode": "0644",
+      "sha256": "d4096d7142c1e3e07f9160a578bbfb6cc7cd1dd4d483e0a685022e4789abe290"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/base-64-decode.md",
+      "bytes": 475,
+      "mode": "0644",
+      "sha256": "299c1a40d594242174816bbe7f441f0c959e47348bbaf1421c843347dbc74f8b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/base-64-encode.md",
+      "bytes": 741,
+      "mode": "0644",
+      "sha256": "0a3b539d9dfff68faa6ce527c71bc06c9b642bf3cf3b9d6de1e4ca252beb53b6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/encodeurl.md",
+      "bytes": 888,
+      "mode": "0644",
+      "sha256": "c4a42719c5600004b17fb0906c1f917e995d832f16e354329ae4d75bf935f983"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/hmac-sha1.md",
+      "bytes": 795,
+      "mode": "0644",
+      "sha256": "5f19fe22e2f1413a30a4759e99619efce88368d52dd214e61f66aec33eb9f1b0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/hmac-sha256.md",
+      "bytes": 1084,
+      "mode": "0644",
+      "sha256": "5484ca5839ada2838d6c17d0ae4d11cbb6eed7fa5c21275d554177dd3a98720d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/hmac-sha512.md",
+      "bytes": 1192,
+      "mode": "0644",
+      "sha256": "136c5a91d48c716c27715a71b919a359b005f9d0ba98c83199208bdb45e1dae4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/index.md",
+      "bytes": 1896,
+      "mode": "0644",
+      "sha256": "05bd0c5965c06c4c8d035dbfd5e6d58b9104266e4e3e8f0d4b85a9b7aebb827c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/md5.md",
+      "bytes": 494,
+      "mode": "0644",
+      "sha256": "6d741cca3ab504556e147686bd0d691245e7805e2922d9f9a6a39b0e2e398cb0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/sha1.md",
+      "bytes": 519,
+      "mode": "0644",
+      "sha256": "d6fce5576b630b6a8046069a24cdb6ef7f7ff9500857b4810023c8709cbbd706"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/sha256.md",
+      "bytes": 1199,
+      "mode": "0644",
+      "sha256": "64b7c22170f907efb3cafd8a57dfc1d376209a199f5d294d71e166814b6056c2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/sha512.md",
+      "bytes": 611,
+      "mode": "0644",
+      "sha256": "0a8be7020c2384c2382b822719436599b14c9b52720841169488d6b14dbdf2d4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/urldecode.md",
+      "bytes": 458,
+      "mode": "0644",
+      "sha256": "0922e658ccebafab5beeb31dff1db97f8090054a0a000aec49e5e7f88255c2a7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/encryption/urlencode.md",
+      "bytes": 639,
+      "mode": "0644",
+      "sha256": "ac0341f4d1298c2dbb23c3bf3fed1b6a81064f98c5f2cae3ece1e5868ba758ca"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/error-messages.md",
+      "bytes": 10117,
+      "mode": "0644",
+      "sha256": "e402ed38bc7cb575b7c18f864625b7aa4e7c07dec7a938522df7464629c157cb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-attributes/actualname.md",
+      "bytes": 637,
+      "mode": "0644",
+      "sha256": "c6acdfb55297b805f2d125cce1068632f3b05f41e9a067351e6f10c74bb6bc27"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-attributes/content.md",
+      "bytes": 932,
+      "mode": "0644",
+      "sha256": "eae7e1fedd52d6beec336d36b00e3ed44fc39f42a9b53b08db773f2b47cd98fe"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-attributes/index.md",
+      "bytes": 320,
+      "mode": "0644",
+      "sha256": "d2d6587f478f84833a72607a7bdbd8de3201a6b26184964f3dd349ee7737b322"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/compress.md",
+      "bytes": 2019,
+      "mode": "0644",
+      "sha256": "cddd4ceec2d9e4b180df251707b2d1918d7c4759dcc65f9a70680e835d08ad96"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/convert-to-pdf.md",
+      "bytes": 1396,
+      "mode": "0644",
+      "sha256": "8f57a04e1397770411a875d7913c6953f7e8e3b7e015ee093c5b55f0a76ed0c5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/extract.md",
+      "bytes": 1364,
+      "mode": "0644",
+      "sha256": "3627bea732849e7e1503b9636e74d53a3d997cfcc6e775f7437f1c9ee87ffb7a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/get-file-content.md",
+      "bytes": 1091,
+      "mode": "0644",
+      "sha256": "c642b08b2564dd85afb0ba56d49f23f1a5d4b97d26c1323c1e522447522c233f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/get-file-name.md",
+      "bytes": 973,
+      "mode": "0644",
+      "sha256": "cf6f4fad40eb7834852673cd0ca4c4b80dd7c1ae97884c68264da4b28bc3006e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/get-file-size.md",
+      "bytes": 887,
+      "mode": "0644",
+      "sha256": "c28dabd8b0c200cb7701822b63a9dfacdbf5d00701f90911ea5b07f4e1df58b6"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/get-file-type.md",
+      "bytes": 787,
+      "mode": "0644",
+      "sha256": "d942c7ca21e0fbb06f8fa0ecdc1246147447ce3e05eb87855be582ed19982559"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/index.md",
+      "bytes": 1122,
+      "mode": "0644",
+      "sha256": "c0a7e09f4e68ddee48a17f75cf18441de620a79119ea44e47427959dae14b71b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/set-charset.md",
+      "bytes": 1117,
+      "mode": "0644",
+      "sha256": "eb5ab8afeb1c4d51dc095146b23cff040dbdc726078979cb9c345a0a3b3e949b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/set-file-name.md",
+      "bytes": 1041,
+      "mode": "0644",
+      "sha256": "408ece75b16e1781eea3df523285a5ec1fe482c39c8a9a20ede238ae7f845fa2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/set-file-type.md",
+      "bytes": 1272,
+      "mode": "0644",
+      "sha256": "bb6000cdc61c1d6f88f1b1c0c8dba70a4540c3e15fd920472d996826c700e549"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/file-functions/to-file.md",
+      "bytes": 1331,
+      "mode": "0644",
+      "sha256": "02049008dc4c015ebef8273515db9dc7775359b87fff0289478add7f15719c20"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/file-operations/index.md",
+      "bytes": 344,
+      "mode": "0644",
+      "sha256": "4b0e012ae72a60904bee05e776a0d6191cb5eca08275e60aa9d8da9114c62a79"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/index.md",
+      "bytes": 2578,
+      "mode": "0644",
+      "sha256": "15e8f8acbe5fac47ef1fdac8c8738eae80aa177836c3d862b9bebcdcc7d5d799"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/introduction-to-deluge.md",
+      "bytes": 6926,
+      "mode": "0644",
+      "sha256": "955cfbc0ac91f90ac5315321b8620570cab0a9217df02b19be3bf3265c3f8384"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/openurl/functionality-based-urls.md",
+      "bytes": 5863,
+      "mode": "0644",
+      "sha256": "4fa1fd7ed49eb7e375f8b8759f3e43dad085350011adda92f64cf3467f6398e8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/openurl/index.md",
+      "bytes": 824,
+      "mode": "0644",
+      "sha256": "5dea85b24649cf28ad54bd9c3eed7c54ec477263337422f44e305e1aa34609d8"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/openurl/navigational-urls.md",
+      "bytes": 1257,
+      "mode": "0644",
+      "sha256": "a65f9c79dfa0c1afddc3553363a9ead1043a3269c99bc8cbad5ce350ef18a46b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/openurl/openurl.md",
+      "bytes": 2938,
+      "mode": "0644",
+      "sha256": "456aac55b19d9de4fa755ebf061498059853e71469bfc378327621544c33176d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/openurl/style-based-urls.md",
+      "bytes": 4277,
+      "mode": "0644",
+      "sha256": "a6f53d186101934636910fa083a3716bd67607d93bdc3fc1c3579014ac162353"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/openurl/zc-loadin.md",
+      "bytes": 1072,
+      "mode": "0644",
+      "sha256": "ee92ae23c922854ed989ccfe36873b43033b41fcd0ffdbbeb77bf4dee54b1a30"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/task-to-category-map.md",
+      "bytes": 1871,
+      "mode": "0644",
+      "sha256": "4ac58691a4333c53503502b4a42c4ae3a40de994f6d1ecedf02af58bfdb79af1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/tips/index.md",
+      "bytes": 306,
+      "mode": "0644",
+      "sha256": "01df4b087144d629a8d1eadace81106c47a4618a86c310308032c7b8140ac37c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/tips/integrationsTips.md",
+      "bytes": 5191,
+      "mode": "0644",
+      "sha256": "e431bda7a0057f510aef6324545892bf8e0a78513a3c94b299c649d5be966b47"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/tips/patternsTips.md",
+      "bytes": 7990,
+      "mode": "0644",
+      "sha256": "f6770b176a01801e52767147767c083a8606903c7425d7ea1375123b01cf339a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/add-append.md",
+      "bytes": 1980,
+      "mode": "0644",
+      "sha256": "b908d00b423876e078d487d595bd23b990f143a0a564c9cb37023dbdcb0539a5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/alert.md",
+      "bytes": 1833,
+      "mode": "0644",
+      "sha256": "84eedc19a1805f3f2a43262dd94291550f48878f37a9bcc64088c577f3341fdb"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/clear.md",
+      "bytes": 860,
+      "mode": "0644",
+      "sha256": "296498f56c1ce5d408d42d9a7ce15183e28b9215d0a4c1631c78ca7acc08b856"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/enable-disable.md",
+      "bytes": 1535,
+      "mode": "0644",
+      "sha256": "6eaaf3068df8a9aa3e0759e78135de19ec2a16490553dff1770d7b6f07c46e7d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/focus.md",
+      "bytes": 1675,
+      "mode": "0644",
+      "sha256": "aa192453ec4e1b517b510e5b57c61f7f5a2fa43dd6ea92d6967f0f95685201b4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/hide-show.md",
+      "bytes": 1571,
+      "mode": "0644",
+      "sha256": "651f5a66467648523105421c4226c90011fdca2b96973c48a631ee56904c484b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/index.md",
+      "bytes": 3201,
+      "mode": "0644",
+      "sha256": "73a169cc3d2b2641dfa298760cba81e8592fa467742fe27175b835edcdb03765"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/reload.md",
+      "bytes": 146,
+      "mode": "0644",
+      "sha256": "a1255b7f335653bfac7c0bc10301cb8f514888a011914228508a063ee45565ee"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/select-deselect.md",
+      "bytes": 1389,
+      "mode": "0644",
+      "sha256": "87b47a054c37ba374197f58ea7d77b8df550524898cf9cdafdd35723e43262be"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/ui-functions/selectall-deselectall.md",
+      "bytes": 770,
+      "mode": "0644",
+      "sha256": "886710e0e2443b3064e7d882bb52b9e7ddfd83370d2ce52df9e7b4f5548f62b5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-language.md",
+      "bytes": 700,
+      "mode": "0644",
+      "sha256": "58614447a4faf8c49f71610bef9a01bbd11146a28eda45e6ed5bd38c697c31c7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/assign-permission-user.md",
+      "bytes": 2098,
+      "mode": "0644",
+      "sha256": "315ee935ea9ff8095ae2772e70b67552fbce1c183b188577e67e8dce6645682c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/delete-user.md",
+      "bytes": 1096,
+      "mode": "0644",
+      "sha256": "3edb0075f8b42b896fb18867af3e573ff30058d2ca9700fe1358cac93a11fb90"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/determine-user-permission.md",
+      "bytes": 1027,
+      "mode": "0644",
+      "sha256": "50c7b47e4b45db65c0d85df4c490e23f0075f8054fa1b597e2120d31e28f440c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/determine-user-role.md",
+      "bytes": 1169,
+      "mode": "0644",
+      "sha256": "b0618d7ea51bc21417e664b1014e7b88955ae5655c66c52d9bd75059f36fa6fc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-admin-emailid.md",
+      "bytes": 593,
+      "mode": "0644",
+      "sha256": "344960f1f4dd09c52854ead15e76b7c457ce2bc5a58b789f42712bd885d5e812"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-admin-username.md",
+      "bytes": 566,
+      "mode": "0644",
+      "sha256": "bea888a5135bbcb7f0b842e97819eb1d090c226d823b8d71245a9b6b65cdb22b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-current-user-permission.md",
+      "bytes": 687,
+      "mode": "0644",
+      "sha256": "bba93b4339f657aa7c2bfbdf364fe39d0ccfcd713b6fdeda069fa6a64166a998"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-specified-user-permission.md",
+      "bytes": 1931,
+      "mode": "0644",
+      "sha256": "9191ed21086496291694ceaf76b7f0bb7c4c209b7cd51b503a87ecc7773efbf1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-specified-user-role.md",
+      "bytes": 1881,
+      "mode": "0644",
+      "sha256": "b367a44c9bf83732433e0b8e8dd892a5bbb45d053f9c72e0cb9f2a011b6a244d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-user-emailid.md",
+      "bytes": 635,
+      "mode": "0644",
+      "sha256": "346b50f39d65e1aaee21c58914f586c83504a31651c058b81dcd15d231ab9cb3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/get-user-username.md",
+      "bytes": 596,
+      "mode": "0644",
+      "sha256": "ad821d207461888b52f51c8dc55f468baa56f515771b5aa2401c18ef51432b9b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/app-user/index.md",
+      "bytes": 1487,
+      "mode": "0644",
+      "sha256": "aa36677076e2e4ffe6ed26ca42a0803a7200675f67b35cdd1df738daa9d12be9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/cancel-delete.md",
+      "bytes": 999,
+      "mode": "0644",
+      "sha256": "62d18949311159e3ef60935c4550dad39bf9b4d0e6ce0e82ce7bf77465fdee89"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/cancel-submit.md",
+      "bytes": 1195,
+      "mode": "0644",
+      "sha256": "ffa4013922cf2961493c5a55f9ca3f5ce21f35796eac27e5ee11a6d904812bc5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/index.md",
+      "bytes": 564,
+      "mode": "0644",
+      "sha256": "b32769138d12e977258167b343733af02c81d24908125e7bd543100230b4cb1f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/assign-permission-portal-user.md",
+      "bytes": 1164,
+      "mode": "0644",
+      "sha256": "1dd855b6485fa7c9b0bba57df848abc3356a19d76b3ee210b36218c2fb8a9e0e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/delete-user-portal.md",
+      "bytes": 800,
+      "mode": "0644",
+      "sha256": "a421080d0e4813e9cf8989973b413143a460481b9518b15635c0981d89f2f8d5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/determine-portal-user-permission.md",
+      "bytes": 1081,
+      "mode": "0644",
+      "sha256": "6580a1114829e41962d6d5d7d544c32513ef7d800f2fafa060a5cc35b23301b0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/get-portal-admin-emailid.md",
+      "bytes": 517,
+      "mode": "0644",
+      "sha256": "2bf4ff68bb5f8f6964dff994561204867d55f7117c249b8af979fd266a6659f0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/get-portal-admin-username.md",
+      "bytes": 505,
+      "mode": "0644",
+      "sha256": "2087dee57f61a34b66ab3ddc83a2b47035aadd2bd50da4e4b1db2eecba31ea11"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/get-portal-user-emailid.md",
+      "bytes": 663,
+      "mode": "0644",
+      "sha256": "2f03e39ec42a28769ffc9885733b62feada9b467cf889837cfba7a7c81928add"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/get-portal-user-permission.md",
+      "bytes": 654,
+      "mode": "0644",
+      "sha256": "503bc206e28b9ab81307748efbd81cb871b9f47f7bbeebb502c38cd1f4d4b46c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/get-portal-user-username.md",
+      "bytes": 633,
+      "mode": "0644",
+      "sha256": "eb34812886e125a1ea645d75f175f89e262486960ea255207d95b52d7b2cfba2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/get-specified-portal-user-profile.md",
+      "bytes": 1414,
+      "mode": "0644",
+      "sha256": "10c2ebc8ebddbafe1634df0459ec48c2fca896c242b77ba145be2e52fef5d0b3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/user-permissions/portal-user/index.md",
+      "bytes": 1427,
+      "mode": "0644",
+      "sha256": "4ae6b65f276c24fd4505256f38854c36d921edd99ea331924ce430cbdc5134ec"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/webhook/index.md",
+      "bytes": 610,
+      "mode": "0644",
+      "sha256": "83acab912ebd24f84d1dd76115284728f21caa9e60da5a6d4ac435108e676464"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/webhook/invokeaction-task.md",
+      "bytes": 8359,
+      "mode": "0644",
+      "sha256": "5ab9e3106ef44d571a6869817edd9dad9d03dcf4f5223a33c126537f4f1e69e0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/webhook/invokeapitask.md",
+      "bytes": 7450,
+      "mode": "0644",
+      "sha256": "03d1f9378bd96964a320931b60e927b89d6e49adf34be05f0d28441c039f8633"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/webhook/invokeurl-task.md",
+      "bytes": 13661,
+      "mode": "0644",
+      "sha256": "a2234580132173ab148622f3f63a1df5ef6646f8d34a7e6b370c9cc67742a3e5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/xml-and-json/executexpath.md",
+      "bytes": 2985,
+      "mode": "0644",
+      "sha256": "d091694695b34c6a2dfdaac29200fb8ee7b268194299fb70de05b19132a2f3ad"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/xml-and-json/getjson.md",
+      "bytes": 1794,
+      "mode": "0644",
+      "sha256": "3062b678443d5d394578e2795491a8660016b59390a74a864954db4c1b65d22e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/xml-and-json/index.md",
+      "bytes": 585,
+      "mode": "0644",
+      "sha256": "65638916487da2138d1e56c400061a5f54346d613bdced446918c1b545d84da4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/xml-and-json/tojsonlist.md",
+      "bytes": 1410,
+      "mode": "0644",
+      "sha256": "1d076edba56ffef09edf84a5089958c545d739b902eac46f7b70715aea7c6664"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/xml-and-json/toxml.md",
+      "bytes": 877,
+      "mode": "0644",
+      "sha256": "13db29f2b3c382be66f9a34c0acfd3612b83e6ec78a95c88cd9d94112acaab71"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/deluge/xml-and-json/toxmllist.md",
+      "bytes": 927,
+      "mode": "0644",
+      "sha256": "ad97441b8beafd95fec713cef9014533209d46b35f858571688aefaf9c944479"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/details/menu_examples.md",
+      "bytes": 3579,
+      "mode": "0644",
+      "sha256": "3016498c02762d88c44589961fa5bf05d5454cc2b929f94038d5ef22cbb405ae"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/details/mobile_customize.md",
+      "bytes": 1772,
+      "mode": "0644",
+      "sha256": "9656b961335cfe02c61fecba44c04fa1b4a39520c9ec77915889d9396831372b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/details/report_examples.md",
+      "bytes": 6053,
+      "mode": "0644",
+      "sha256": "021c9e9bfa96504f1c422c8319477970d05e72bd75c911ed01fbfe9a53f3cd00"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/details/web_customize.md",
+      "bytes": 11242,
+      "mode": "0644",
+      "sha256": "02dc2d7e96fe4ade928752d60a314304e738ed2b35585f1d9c227132a1237175"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/details/web_themes.md",
+      "bytes": 10618,
+      "mode": "0644",
+      "sha256": "ad90d88a6c39369729fc5135919db6744034ba5318ddd10452a8cbd75ac3efbf"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/deviceReports.md",
+      "bytes": 5870,
+      "mode": "0644",
+      "sha256": "cf0c68e1010ccf0386b2846a4cb3eb29ea0a2268159ea7eab0d8e4a4cba660f3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/devices.md",
+      "bytes": 5168,
+      "mode": "0644",
+      "sha256": "603d98cf8f64d11dc0916b9fcff72386a76b6db12b60adf3b39e46cf8be633ea"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/index.md",
+      "bytes": 1631,
+      "mode": "0644",
+      "sha256": "6b6766c67c00404b5e6d02c913c2275b989c814e5d1f525cccf2bab8192316ee"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/devices/menu.md",
+      "bytes": 6187,
+      "mode": "0644",
+      "sha256": "81d236454c14a455d67b5fa9ae7f7dae6afb644f06957530cf7fc3a4e3d24988"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/AI_fields.md",
+      "bytes": 11965,
+      "mode": "0644",
+      "sha256": "d1f95f263c71023a27611637b972eb0f9504b441da5ea9ed6aa330406eb330c7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/chat-agent.md",
+      "bytes": 5617,
+      "mode": "0644",
+      "sha256": "e4e4b9a67534feb4331d667834a017025ebb917e4c9dc0133539aa446411f870"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields.md",
+      "bytes": 9080,
+      "mode": "0644",
+      "sha256": "4979a7371f07e9049710008477eead52150f44e1b72771922cf56f7f2cde53a1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/address.md",
+      "bytes": 3075,
+      "mode": "0644",
+      "sha256": "e2e82bdfaff082139ce52aadb7bf18a2b38fd24990c4baf7c07162784deec355"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/choice.md",
+      "bytes": 1794,
+      "mode": "0644",
+      "sha256": "bec5c6f5166c7d9df1e2f6a1aaca5eef76b821505283b228fea5d3b86e2ea820"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/currency_codes.md",
+      "bytes": 2455,
+      "mode": "0644",
+      "sha256": "212766ad0378ca032d8a0641425e927972be5ff6e27fa7e6ba4347dc50245981"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/formula_autonumber.md",
+      "bytes": 1019,
+      "mode": "0644",
+      "sha256": "3cbe49f54f08c906b5ee2bc8ec25c02998209443c41693a57e4910c0b3c4b578"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/image.md",
+      "bytes": 1966,
+      "mode": "0644",
+      "sha256": "b1a3cd398197d92af8a496a31b4a23852358a7d9fd4912e3837e30bfefc0cdf9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/lookup.md",
+      "bytes": 4382,
+      "mode": "0644",
+      "sha256": "93268c5310ad358b31254d9a25ed9fef379f43fabefdb2b8184f6ecd10329371"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/media.md",
+      "bytes": 1020,
+      "mode": "0644",
+      "sha256": "591a5c89ded64fa40ba050129a8da369a853e7d3d440c834cd209b5f2f1a906c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/name.md",
+      "bytes": 1938,
+      "mode": "0644",
+      "sha256": "0d14159049ed3b0d10a4fc951b083ee50ff4765a9fcfe4e7e344942ef1eb5f05"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/richtext.md",
+      "bytes": 1959,
+      "mode": "0644",
+      "sha256": "1976703f57986508eb903f8675474463b320669e4f383b3fb46d6c1d1ab66e80"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/section_rules.md",
+      "bytes": 5799,
+      "mode": "0644",
+      "sha256": "1ab2c72c8fc9d6f18d7b83040aeca1cb517ea6f9a9c58409c8d53715de4a1219"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/special.md",
+      "bytes": 2112,
+      "mode": "0644",
+      "sha256": "9e87ab9175305089d5aa37b6cee1a668adee29f0ff3a5a61c3a43d1980243964"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/fields/subform.md",
+      "bytes": 6058,
+      "mode": "0644",
+      "sha256": "c02164187fc5ee0fd37042cb52c55adc6dd18ec1fa126df01bfccaea96d9c617"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/forms.md",
+      "bytes": 9710,
+      "mode": "0644",
+      "sha256": "8c3bbdbf21fe19f30a6fa6c9f8fef6ed2ea88aab92557eb41a1e00669a904b53"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/forms/actions.md",
+      "bytes": 1177,
+      "mode": "0644",
+      "sha256": "7896fe0b6c7d513d61d9e6cd41a334a3e5cf18308df6ccf5ac8be01b5e60ecb1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/forms/geofencing.md",
+      "bytes": 868,
+      "mode": "0644",
+      "sha256": "93546a1391521fb3f2ed60409e966bfdf7de0fb53ac5050393a5471b1a868e23"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/forms/restrictions.md",
+      "bytes": 1466,
+      "mode": "0644",
+      "sha256": "2064c2cc598e12d19e1390edb599dad18266e2547e0c291efa77e8c1c0ae21ab"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/index.md",
+      "bytes": 3143,
+      "mode": "0644",
+      "sha256": "76d40fd93863c8fbb05917173faad59c05879c04361a33916ccbd536d9f4f8a5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/integration_components.md",
+      "bytes": 12914,
+      "mode": "0644",
+      "sha256": "52295d027cc00d41752d28b25c9239a87d57e2050ff2791df30bf9af9372b47f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/integration_fields.md",
+      "bytes": 133,
+      "mode": "0644",
+      "sha256": "6269ad20f85b1c4f29e0a8e0bac779dfb05e3f62a8bd2e3f3fe5c3e878d60551"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/record-template-schema.md",
+      "bytes": 20964,
+      "mode": "0644",
+      "sha256": "4da4108c043e2344bce80da8bfec286bf4944f3ba159938991699dd7a80f571f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/record-templates.md",
+      "bytes": 5721,
+      "mode": "0644",
+      "sha256": "bfc6bc897e0ac0f6709392372818833eb5199f6da86ce5ae81e6bd139b1823f2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/stateless_forms.md",
+      "bytes": 4928,
+      "mode": "0644",
+      "sha256": "57eeec6c60789b90a5e62b42d0dbe4d78cccecb73929f7edfba740143ba0dc62"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/forms/tips.md",
+      "bytes": 6902,
+      "mode": "0644",
+      "sha256": "75cf00c09a23d0eb30f87d10af42a5bde7611d9639f851c423c0345b433ef5c0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/app_builder.md",
+      "bytes": 6880,
+      "mode": "0644",
+      "sha256": "a278b23b3489a0cebf76d8bafba4e47b745fb6467f5dc3d8243f1288f2513ded"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/business.md",
+      "bytes": 4645,
+      "mode": "0644",
+      "sha256": "198b022eff0a5b8868b0be33509ad9b48787bfa9e84f2f709fc94aff498934ff"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/clothes.md",
+      "bytes": 2431,
+      "mode": "0644",
+      "sha256": "2adb1feaf9602196164c93e171226cc854deb1b4100213ca47ad685bceba197c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/design.md",
+      "bytes": 4229,
+      "mode": "0644",
+      "sha256": "38ff9d2c3de9453b83667ef1a8a1939435851c9fffb1968ffc93110b2a01b35c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/education.md",
+      "bytes": 1245,
+      "mode": "0644",
+      "sha256": "858a4401654104d8cede9d04ae6ef2ffb52e4e015c7ccf20b7aef652cf961925"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/emoticons.md",
+      "bytes": 3093,
+      "mode": "0644",
+      "sha256": "bbb7dd50ad1b386f162e90edcd39ce61e971bc9a0147983d2fff1afd0ee55347"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/envir.md",
+      "bytes": 831,
+      "mode": "0644",
+      "sha256": "d839ed65183f605dd57e4548b71b6bd00755a2606db55d83fae55ea6bd69b5e9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/files.md",
+      "bytes": 3998,
+      "mode": "0644",
+      "sha256": "addf5ea4649258017c60a32879c11e6301904830f9b0d6ba9f538f818641aba3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/food.md",
+      "bytes": 3853,
+      "mode": "0644",
+      "sha256": "7d57b3bfa5f90331a8f76b68087255352d1bd92b7f7beefd8e8709a3e972cda0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/furniture.md",
+      "bytes": 1780,
+      "mode": "0644",
+      "sha256": "69d3208fa4658ef235aa93e9ba3346f592ef2aa5341a1a3d5a2ebfb795e9bc39"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/general.md",
+      "bytes": 223,
+      "mode": "0644",
+      "sha256": "4500d190738d809c4d8073cd44d892657ff9ea2ffe9bd58af87723ef499c4998"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/gestures.md",
+      "bytes": 1794,
+      "mode": "0644",
+      "sha256": "539781bc7f390180d4566e5743f71f12efa2a455f66fd6f70cf4559ba68d6a2a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/health.md",
+      "bytes": 1890,
+      "mode": "0644",
+      "sha256": "0d8b18690450defcca4060569c1f96e65b2e14dea0e4a5db890fcaedc43df810"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/holidays.md",
+      "bytes": 1838,
+      "mode": "0644",
+      "sha256": "f596d65a0d358ca8e574e6642766b268dfbfe4f3f8048e1aa686e6d546a92621"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/index.md",
+      "bytes": 2608,
+      "mode": "0644",
+      "sha256": "d6d8887c9b5b6b2c1db9580f31010a6eaeba37b8a7f6d5ae7c5f2e4e830fb196"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/loader.md",
+      "bytes": 209,
+      "mode": "0644",
+      "sha256": "d687f0d550d2e85d207ca723b973907490b6f95e5ce997bc2f78b4ac29b20aec"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/location.md",
+      "bytes": 2138,
+      "mode": "0644",
+      "sha256": "75aab062a5e8026bc010229947a26013acc3e87c5c34a4155a1f642134bfed5f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/nature.md",
+      "bytes": 1356,
+      "mode": "0644",
+      "sha256": "2f2bfe07aed01d7b885355705a4f9ee1cf24f6a55a3e36a1cbd42e35dacf1dc2"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/objects.md",
+      "bytes": 1711,
+      "mode": "0644",
+      "sha256": "cf0efc4543c7a0834ac5cb9b3c35f09ea6976e53c991f4e35bfecb95f903d199"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/shopping.md",
+      "bytes": 3110,
+      "mode": "0644",
+      "sha256": "b48040272f70f6c1c8cd0f990969c97ed71bb459926ffd63f281c57e51e5093b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/sport.md",
+      "bytes": 2048,
+      "mode": "0644",
+      "sha256": "888e41f40b20aafb8cc6d1f80ff22e56cffa91b342afaa82a5a2d1894ca3d629"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/tech.md",
+      "bytes": 2150,
+      "mode": "0644",
+      "sha256": "8072aefed229791b0818215e2814b11d9f2d21f4c1226dfa45d13bd76ac762ea"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/text.md",
+      "bytes": 946,
+      "mode": "0644",
+      "sha256": "208ff341a5a6a4a3dad5b6b859f93181c297562f3cf53f703bee9e5d86ff2b25"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/transportation.md",
+      "bytes": 1571,
+      "mode": "0644",
+      "sha256": "dc04204777eae2611157bfb09add7f92cf0595d4b6d9c308498e88cf6928b701"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/travel.md",
+      "bytes": 2454,
+      "mode": "0644",
+      "sha256": "76cf06f4514f616e4b9a1b70387e83505a4d9123e507e2514579e6fc48f4607d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/users.md",
+      "bytes": 1310,
+      "mode": "0644",
+      "sha256": "5117739636dffbfd9089ce6e059b1b9337c7c7c4b892455d45420c22f550c0e1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/icons/weather.md",
+      "bytes": 2013,
+      "mode": "0644",
+      "sha256": "21ce8618cc821ea2a45c9e71734d9b3eafc1f9262a2d5c92d3ea02cdb3fda29c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/index.md",
+      "bytes": 20082,
+      "mode": "0644",
+      "sha256": "c2c205b480a5dbecac85849861de8273cee430daa5af3bc7906b0546513caa9d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/library/widgetjsapi.md",
+      "bytes": 12091,
+      "mode": "0644",
+      "sha256": "13e90f45da7b209129848196271bf73e637ee033f17b233ec8ec70ac80f42a7e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/library/widgets.md",
+      "bytes": 8361,
+      "mode": "0644",
+      "sha256": "73ce380baeda6e007e58e6512a1221e2655cdd1a7758df6f24324d411a0215df"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/misc.md",
+      "bytes": 6395,
+      "mode": "0644",
+      "sha256": "f67fbc97195cf8e073c0133690cdee983f5550693159fb2b734a7ca7412f164e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/miscTips.md",
+      "bytes": 2028,
+      "mode": "0644",
+      "sha256": "d35a297615390b13d57afe2386c451d04bc05adeed17e98512b4e79f92dd60c9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/board.md",
+      "bytes": 49676,
+      "mode": "0644",
+      "sha256": "48685b79d81909c4cee7413e72f66020a4d8a24f71b25204e8186574d69ccb6f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/button.md",
+      "bytes": 10194,
+      "mode": "0644",
+      "sha256": "d46a54c794761d2c9b77c5a46703057bce25d3c8dbde720a504007eafe5b38c0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/chart.md",
+      "bytes": 22911,
+      "mode": "0644",
+      "sha256": "c0485f5a001af14a652a4e169683180661933bcf2c68a3867033c5ee44396860"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/dsOutputStructure.md",
+      "bytes": 9115,
+      "mode": "0644",
+      "sha256": "a40768be1b6ce9be1b3ad2a5695ebddc28e6ce09a48f7112a73bae527b8ccecc"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/embeddedForm.md",
+      "bytes": 11141,
+      "mode": "0644",
+      "sha256": "35aebbf5016c653ed09b97b14cbc7c8f03c04f18b72432ef709dffab84880a6e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/embeddedReport.md",
+      "bytes": 10994,
+      "mode": "0644",
+      "sha256": "3386f7aa93096893db347ae671cb599d8f34c3c68587863acbd75b1de47fd7a5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/gauge.md",
+      "bytes": 20490,
+      "mode": "0644",
+      "sha256": "ef42ac5694db0c2af45f174779a343c1d419127860aca19a238baff67bb3118d"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/htmlSnippet.md",
+      "bytes": 8969,
+      "mode": "0644",
+      "sha256": "edeb16dacdee0d94ec6435267df2169918d0b3a6a7ced441d6bb3ad9532e32f9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/image.md",
+      "bytes": 5150,
+      "mode": "0644",
+      "sha256": "e0aa5c74098d515f7d005e5ca4711252fe3df4faebbdb708ab5f6cb8a588df87"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/index.md",
+      "bytes": 25366,
+      "mode": "0644",
+      "sha256": "e0429a4cc55d4ccbf5be8de4232409bf0cad090365dcb1b7be5d1f1b2716b85a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/multiDeviceLayouts.md",
+      "bytes": 4065,
+      "mode": "0644",
+      "sha256": "7fb731ec4c2ed5aa7f338ac4ff5d792da73e79c855d70a6f40fd795402018757"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/pageOnloadScripts.md",
+      "bytes": 6328,
+      "mode": "0644",
+      "sha256": "0832fda8e48e5f25360c5055b8a1ea691e69d68e4eb5d123cc99136d09007ef0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/pageParameters.md",
+      "bytes": 12750,
+      "mode": "0644",
+      "sha256": "e3a75260a910d8eb75aa4efd8f104c1aa75fdf2031431e8b2368182bdd38c546"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/pageVariables.md",
+      "bytes": 2379,
+      "mode": "0644",
+      "sha256": "cb861759a6debe139b99c20aab0d8200c9918a8911001c7eaaaad84de35efdb4"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/panel.md",
+      "bytes": 43930,
+      "mode": "0644",
+      "sha256": "9335647f2ebdf44548a48cad1e5813f2616a49c17ee6a3d92608ad78b1b05ffe"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/panelPresets.md",
+      "bytes": 4920,
+      "mode": "0644",
+      "sha256": "27af3774c36ce39e3f522c4d9dd03bb0c0230c95f929a408d09341b9c0554383"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/searchBar.md",
+      "bytes": 15046,
+      "mode": "0644",
+      "sha256": "5432538fcb106168cc7b46474a585597744754f3f8d33ccd2acc31c7a69e0ad9"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/text.md",
+      "bytes": 5458,
+      "mode": "0644",
+      "sha256": "6856f87ad698014f0eb19fb8770d2a762a50570b101a6429e362b92dab847b42"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/dashboardHeaderTips.md",
+      "bytes": 8693,
+      "mode": "0644",
+      "sha256": "d78510a6a5e1267032799691f6dd7903095f76b97e21532fc525f208be3b63c7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/iframeTargetTips.md",
+      "bytes": 11761,
+      "mode": "0644",
+      "sha256": "deea23f5689b8627c7cea28c1a672a4bfa3dc5ce269fcaa7bf35a48a5382fd6c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/index.md",
+      "bytes": 1062,
+      "mode": "0644",
+      "sha256": "a42a9b8eacc665b9a820ee267fe1a169d258cec378e7ef75edb418da7e194d81"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/searchTips.md",
+      "bytes": 6215,
+      "mode": "0644",
+      "sha256": "c57bc0797d385eba91b5b2c6ab9bfffadee498668392e785488e37d15ec81808"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/tabStylesTips.md",
+      "bytes": 9356,
+      "mode": "0644",
+      "sha256": "76e2ba1e2faa39538ad2e36804846181f9b13959bd2c79f96b3d4585e3ebac22"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/tabsTips.md",
+      "bytes": 7887,
+      "mode": "0644",
+      "sha256": "9a1d8eb7f695c570797289b1e2bc0e91b32b794a94ecc44397174f34923e42ed"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/tips/tips.md",
+      "bytes": 10360,
+      "mode": "0644",
+      "sha256": "ba33420bd7acc4b09784b0ae62eb43035adde9180ad68240911f4e19b5495ac3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/page/zmlSnippet.md",
+      "bytes": 35797,
+      "mode": "0644",
+      "sha256": "4fb4d57cb408e80140ca82a035684df69fc9a4a5ab71e9b4ceb7a1726516f3c7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/permissions/data-sharing-rules.md",
+      "bytes": 0,
+      "mode": "0644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/permissions/index.md",
+      "bytes": 1167,
+      "mode": "0644",
+      "sha256": "6c29096a42db51128360237a6535ce553b9c02e6f2c503e6881aed6e2642b2e0"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/permissions/portal-profiles.md",
+      "bytes": 0,
+      "mode": "0644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/permissions/profiles.md",
+      "bytes": 4039,
+      "mode": "0644",
+      "sha256": "11497ea1b462745545e6afd3faa6aec7f001152b1e761ed86e7367a5c10ab311"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/permissions/roles.md",
+      "bytes": 2136,
+      "mode": "0644",
+      "sha256": "930dad9ee2551120f44e38b8fce8565cb9ca5fa193349e4920ccec433aaa0a1b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/permissions/tips.md",
+      "bytes": 1645,
+      "mode": "0644",
+      "sha256": "48f8e6fcdf47b77bcda48346e06bedb14e1bdb43530b28dbbf52d672be8605cd"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/calendar-report.md",
+      "bytes": 7790,
+      "mode": "0644",
+      "sha256": "3907e7fe8f1a1f9aed71f219f495e6e74239a11ca5b6613c55ea27626a7c1bfe"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/custom-actions-placement-phone.md",
+      "bytes": 6500,
+      "mode": "0644",
+      "sha256": "57de461722c3c0cdbdee13fb43df5ad574754e318be003ad0e54397780feda6b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/custom-actions-placement-tablet.md",
+      "bytes": 7164,
+      "mode": "0644",
+      "sha256": "fcc8427c0634d09ea46e79a63d354b405406be97e22ed8dfd3f1ae47a910992a"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/custom-actions-placement-web.md",
+      "bytes": 7400,
+      "mode": "0644",
+      "sha256": "c8e24422d69a9a56b24fec98319f221bc55e78356383168680889eb22bceb612"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/custom-actions.md",
+      "bytes": 17476,
+      "mode": "0644",
+      "sha256": "98d14b6b89ebac49eaf90fe87d7e38dbbeb0b50f3eda7129912c5f2120340102"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/custom-layouts.md",
+      "bytes": 5336,
+      "mode": "0644",
+      "sha256": "19c99c33b4f79c45019b53a95a5c9c3d0559dece1be696b83d2d726816a47cb1"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/field-columns.md",
+      "bytes": 12825,
+      "mode": "0644",
+      "sha256": "593edde1b1c1dabe2abaa43f520c0b2bd59683b376e47b549acc207020964d0f"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/filters-sorting.md",
+      "bytes": 7982,
+      "mode": "0644",
+      "sha256": "cc7fbb73c688f6d2960f94c7515826086e3e9755c909a09be43f565968a7616b"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/index.md",
+      "bytes": 9762,
+      "mode": "0644",
+      "sha256": "279b19784c1843cfbdf7517c990f29e972b73ad7c73f7caa8dbcfd2c16f0090c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/kanban-report.md",
+      "bytes": 7944,
+      "mode": "0644",
+      "sha256": "4c0e8c8b82c1746205f60433e889f707f017b710441cced1101da5746442fb9c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/list-report.md",
+      "bytes": 8761,
+      "mode": "0644",
+      "sha256": "b6a17d007ab22bb56d32377cafd2b63c9e1c63805605a9b2e2dd1036ea37590e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/map-report.md",
+      "bytes": 6293,
+      "mode": "0644",
+      "sha256": "315c4b8357929fc7fa5af44dd2df0440efa9bac6f2990056a0110bc24c30741c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/pivot-report.md",
+      "bytes": 0,
+      "mode": "0644",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/reports-config.md",
+      "bytes": 1118,
+      "mode": "0644",
+      "sha256": "6d0a1ae0c0dc97efa84b6958a2eb5484cb9ee71f75fca84ce9a78fbaa27757a5"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/timeline-report.md",
+      "bytes": 5741,
+      "mode": "0644",
+      "sha256": "a609afd3884f2bf90f7cc0563fea2fc791f6ef706194d1569908484772bc7847"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/tips.md",
+      "bytes": 2607,
+      "mode": "0644",
+      "sha256": "02f70a48fd32f239ec6db32a40eb3460fbc0720db33cd66476ae84ff1f37a2ff"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/reports/views-formatting.md",
+      "bytes": 14473,
+      "mode": "0644",
+      "sha256": "a81341b5d586b9cf45bbd0001910f6afed549f92aad6293b859abad4a803e399"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/requirements_format.md",
+      "bytes": 2986,
+      "mode": "0644",
+      "sha256": "e876b817241bcc46ef48fe408051c6aada9632354bb025cf551f4ffd6fbed3e3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/approval.md",
+      "bytes": 5734,
+      "mode": "0644",
+      "sha256": "e82e526abbc6fd51833c4f724eebcfd8ab9372ec03cc8a343b2c75827b265003"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/batch_workflow.md",
+      "bytes": 6284,
+      "mode": "0644",
+      "sha256": "a94e33164fc88ea6a90bb230709d732afae0d6710c63d08afd236a9c8b29ebfe"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/blueprint.md",
+      "bytes": 19662,
+      "mode": "0644",
+      "sha256": "98a6f00ed27b20efabe42fc1096d2267890b2ceccb771c6d89d2c5761544c6d7"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/formButtonWorkflows.md",
+      "bytes": 4715,
+      "mode": "0644",
+      "sha256": "4ebe9ef9b2e6429b16f2d1cb9c3561e45d7a3170d3525358574c57d78e91be24"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/formWorkflows.md",
+      "bytes": 10123,
+      "mode": "0644",
+      "sha256": "d69d0255afd563098177411c6708dab14410ac5ae863994ec767cae4e350ecff"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/functions.md",
+      "bytes": 5000,
+      "mode": "0644",
+      "sha256": "30639d5fbbfb0ec141fd709e1d2d455aa4b1393c9244c52075899ab0ce72ae82"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/functions/java.md",
+      "bytes": 260,
+      "mode": "0644",
+      "sha256": "c00fa708bc6d2dd58223212107228edfd13442c42f838b2edcb7711ffcb7f27e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/functions/nodejs.md",
+      "bytes": 268,
+      "mode": "0644",
+      "sha256": "e145822a307f82bf386f7c1f9e5894d0f0bed679439a47ad279e1c82538f0cc3"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/index.md",
+      "bytes": 2798,
+      "mode": "0644",
+      "sha256": "08a6cfcdf98b8f07da478fd07d19e63322a24081b3b417aee88c2fc6baf13939"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/overview.md",
+      "bytes": 4144,
+      "mode": "0644",
+      "sha256": "24554eb84ff6184514f90e55c7fd3e27d44e29fe7dd13e12587ae55484089e90"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/payment.md",
+      "bytes": 3812,
+      "mode": "0644",
+      "sha256": "64e0d0ff79a3ca43d6748685a4ca7ca8ef341d1d3f608201d5c52c4316f0b50e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/reportButtonWorkflows.md",
+      "bytes": 24165,
+      "mode": "0644",
+      "sha256": "50772698eca8f9b7d0dc954f2c289a53c3cdb161f93d65ff2e32100c890c8d5e"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/schedule.md",
+      "bytes": 9520,
+      "mode": "0644",
+      "sha256": "5fcb728f8bfbe404a5cce607457d91a33b636a0dd2b9546d2b5dcc5327d9073c"
+    },
+    {
+      "path": "skills/build-deploy/kit/docs/workflows/tasks.md",
+      "bytes": 10281,
+      "mode": "0644",
+      "sha256": "27082bd8d65e979db64b70800cdbb20565ed32cd6974eb27903642b2dbcb2303"
+    },
+    {
+      "path": "skills/build-deploy/kit/install.sh",
+      "bytes": 6962,
+      "mode": "0755",
+      "sha256": "90a864915a100dba8ca6aa1eb244ae8dbfaed3f03dbb4c40945c5cb841709313"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/antlr4-runtime-4.13.1.jar",
+      "bytes": 326305,
+      "mode": "0644",
+      "sha256": "54665d2838cc66458343468efc539e454fc95b46a8a04b13c6ac43fc9be63505"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/delugeLanguageServer-1.1.0.0.jar",
+      "bytes": 1288022,
+      "mode": "0644",
+      "sha256": "cc04ce916c75a7b752c8e0f4f7744270d66ed479894295047e69dcd948a83bc4"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/delugeVSCode-1.1.0.0.jar",
+      "bytes": 12275,
+      "mode": "0644",
+      "sha256": "a0d866f5ede50475fb96bfde2ecebe55bf4619d34e85b7957de07ac0ee3a3778"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/delugev1javaimpl-1.0.0.jar",
+      "bytes": 1719179,
+      "mode": "0644",
+      "sha256": "05a722a713c27c91cf240b1c7d625df66a5dc05739156c6ec2c9e04e8764e7ea"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/error_prone_annotations-2.32.0.jar",
+      "bytes": 19397,
+      "mode": "0644",
+      "sha256": "1f52fedb9ac8e0e6aaf312964f4b390312ea45f91a5657050f29780907b484ba"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/gson-2.13.1.jar",
+      "bytes": 286972,
+      "mode": "0644",
+      "sha256": "94855942d4992f112946d3de1c334e709237b8126d8130bf07807c018a4a2120"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/json.jar",
+      "bytes": 90031,
+      "mode": "0644",
+      "sha256": "c243f45f9590c12694a4142ed3f07fc70dfb71e4daebd05ae234bf92a2da92a6"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/org.eclipse.lsp4j-0.23.1.jar",
+      "bytes": 614640,
+      "mode": "0644",
+      "sha256": "b16bbc6232a3946e03d537bb9be74e18489dbc6a8b8c5ab6cb7980854df8440f"
+    },
+    {
+      "path": "skills/build-deploy/kit/lib/jars/org.eclipse.lsp4j.jsonrpc-0.23.1.jar",
+      "bytes": 151978,
+      "mode": "0644",
+      "sha256": "4e1aa77474de1791d96dc55932fb46efdf53233548f38f62ba7376f8b0bc6650"
+    },
+    {
+      "path": "skills/build-deploy/kit/resources/components.json",
+      "bytes": 1944576,
+      "mode": "0644",
+      "sha256": "6b6c30a9a580d75ab2e2f6f4183ca3e812e9bda00b7a58d96526a36ec47283df"
+    },
+    {
+      "path": "skills/shared/capture-screens.md",
+      "bytes": 1494,
+      "mode": "0644",
+      "sha256": "a1b282c8df9e6f2eeaa69aeb2dfa95501851e91a0af533b4eb101320d152b542"
+    }
+  ]
+}
