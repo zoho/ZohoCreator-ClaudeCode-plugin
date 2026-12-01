@@ -1,0 +1,15 @@
+{
+  "name": "zoho-creator-marketplace",
+  "description": "Tooling for building Zoho Creator low-code applications as Deluge Script (DS) files.",
+  "owner": {
+    "name": "Zoho Creator",
+    "email": "support@zohocreator.com"
+  },
+  "plugins": [
+    {
+      "name": "zoho-creator",
+      "source": "./",
+      "description": "Build Zoho Creator DS applications — bundled documentation, component library, compiler, and the zohocreator CLI."
+    }
+  ]
+}

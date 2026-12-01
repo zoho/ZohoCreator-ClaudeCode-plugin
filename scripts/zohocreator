@@ -1,0 +1,101 @@
+#!/bin/sh
+#
+# zohocreator -- the bundle's entry point to the CLI.
+#
+# One script, rendered per host. Only two lines differ between hosts, and they are the
+# two substituted below: each host dictates where its payload sits relative to this
+# file, and nothing else about finding or launching the CLI changes.
+#
+# Why it exists at all, rather than the agent calling the CLI directly: this is the one
+# place that can set the per-host token-store namespace. The CLI file underneath is
+# directly executable and works when called on its own, but a login made that way lands
+# in the shared store instead of this bundle's.
+#
+# On Claude Code this is also reachable as a bare `zohocreator`, because that host adds a
+# plugin's bin/ to the Bash tool's PATH. Everywhere else the instruction tells the agent
+# to call it by absolute path. See the note in each host.json.
+#
+# `exec` so the CLI replaces this process -- exit codes and signals pass straight
+# through, and nothing here can alter them.
+
+set -e
+
+# $0 may be reached through a symlink (install.sh makes one), so follow it first.
+src=$0
+while [ -L "$src" ]; do
+    dir=$(CDPATH= cd -- "$(dirname -- "$src")" && pwd)
+    src=$(readlink "$src")
+    case $src in
+        /*) ;;
+        *) src=$dir/$src ;;
+    esac
+done
+HERE=$(CDPATH= cd -- "$(dirname -- "$src")" && pwd)
+
+# The two per-host lines. ROOT is the bundle root, where BUNDLE.json sits; REAL is the
+# CLI itself. Both are relative to HERE, and both come from the host's own host.json --
+# see WRAPPER_ROOT and WRAPPER_REAL there.
+ROOT=$HERE/..
+REAL=$ROOT/skills/build-deploy/kit/cli/bin/zcreator.js
+
+[ -x "$REAL" ] || {
+    echo "zohocreator: the CLI is not where this wrapper expects it." >&2
+    echo "  expected at: $REAL" >&2
+    echo "  This bundle looks incomplete or was assembled wrongly; reinstall it." >&2
+    exit 3
+}
+
+# Read one string field out of BUNDLE.json. Not a JSON parser -- adequate here because
+# the fields it reads appear exactly once each, and a miss yields an empty string, which
+# every caller below treats as "not set".
+manifest_value() {
+    sed -n "s/.*\"$1\": *\"\([^\"]*\)\".*/\1/p" "$ROOT/BUNDLE.json" 2>/dev/null | head -1
+}
+
+# Per-host token-store isolation, the same contract the VS Code extension uses: every
+# AI-platform host that drives this CLI gets its own namespace, so a login in one never
+# satisfies another. The CLI reads this variable and namespaces its store by it.
+#
+# The host id comes from BUNDLE.json at the bundle root rather than being hardcoded,
+# so a bundle always reports the host it was actually built for.
+namespace() {
+    host=$(manifest_value host)
+    # Same shape as the extension's 'vscode-creator-ai-studio', so every host reads
+    # as one family: <host>-creator-ai-studio. With no BUNDLE.json -- a source
+    # checkout -- still isolate: falling back to the shared store would silently
+    # share credentials, which is worse than a name that is merely less specific.
+    echo "${host:-plugin}-creator-ai-studio"
+}
+
+# `${VAR-default}`, not `${VAR:-default}`: an explicitly EMPTY value is honoured, so
+# `ZCREATOR_STORE_NAMESPACE= zohocreator ...` opts back into the shared store that a bare
+# system-wide `zohocreator` uses.
+ZCREATOR_STORE_NAMESPACE="${ZCREATOR_STORE_NAMESPACE-$(namespace)}"
+export ZCREATOR_STORE_NAMESPACE
+
+# The `Agent-Type` header every Creator API call carries, so the backend can tell which
+# AI host issued a request. Mapped from the same `host` field as the namespace above,
+# not from displayName -- displayName is a login-page label, this is a wire value the
+# backend parses. A host with no mapping here (e.g. a bundle host.json doesn't list)
+# sends no header at all rather than guessing at a name the backend doesn't expect.
+agent_type() {
+    case "$(manifest_value host)" in
+        claude)  echo "ClaudeCode-ZohoCreatorPlugin" ;;
+        codex)   echo "Codex-ZohoCreatorPlugin" ;;
+        copilot) echo "Copilot-ZohoCreatorPlugin" ;;
+        cursor)  echo "Cursor-ZohoCreatorPlugin" ;;
+        devin)   echo "Devin-ZohoCreatorPlugin" ;;
+    esac
+}
+ZCREATOR_AGENT_TYPE="${ZCREATOR_AGENT_TYPE-$(agent_type)}"
+export ZCREATOR_AGENT_TYPE
+
+# The login landing page shows a button: this name on it, that URL behind it. Both come
+# from BUNDLE.json for the same reason the namespace does -- a bundle should describe the
+# host it was actually built for, not one baked into this script. Absent values are fine:
+# the page then just says it signed in and to close the tab.
+ZCREATOR_HOST_LABEL="${ZCREATOR_HOST_LABEL-$(manifest_value displayName)}"
+ZCREATOR_RETURN_URL="${ZCREATOR_RETURN_URL-$(manifest_value returnUrl)}"
+export ZCREATOR_HOST_LABEL ZCREATOR_RETURN_URL
+
+exec "$REAL" "$@"

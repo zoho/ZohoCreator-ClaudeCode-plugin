@@ -1,0 +1,16 @@
+{
+  "name": "zoho-creator",
+  "displayName": "Zoho Creator",
+  "version": "0.1.0-beta1",
+  "description": "Build, edit, and fix Zoho Creator applications from natural language prompts. Use this plugin whenever a request involves a Zoho Creator app: creating a new one, changing or debugging an existing one, or working with its Deluge Script (.ds) files for forms, reports, pages, and workflows. It drafts a plan for your review, generates and compiles the .ds files, and uploads the app to your Zoho Creator account, or downloads an existing app so you can edit it.",
+  "author": {
+    "name": "Zoho Creator",
+    "email": "support@zohocreator.com",
+    "url": "https://creator.zoho.com/"
+  },
+  "keywords": ["zoho", "creator", "deluge", "low-code", "ds", "vibe-coding"],
+  "privacyPolicyUrl": "https://www.zoho.com/privacy.html",
+  "skills": "./skills",
+  "hooks": "./hooks/hooks.json"
+}
+
