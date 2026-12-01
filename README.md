@@ -92,6 +92,6 @@ zohocreator --version
 Claude runs the plugin's own copy of the CLI. Typing `zohocreator` in your own terminal does
 not work, because the plugin does not add it to your PATH.
 
-If that prints a version, the bundle is installed and Node works, so the problem is in
+If that prints a version, the bundle is installed ,and Node works, so the problem is in
 the app rather than the install. `BUNDLE.json` at the bundle root records which build
 this is — version, commit, and date — which is what to quote when reporting a problem.
