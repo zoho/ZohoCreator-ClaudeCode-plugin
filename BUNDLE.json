@@ -1,0 +1,11 @@
+{
+  "host": "claude",
+  "displayName": "Claude Code",
+  "returnUrl": "claude://",
+  "wrapper": "scripts/zohocreator",
+  "bundleVersion": "0.1.0-beta1",
+  "extensionVersion": "0.1.0",
+  "cliVersion": "0.1.0",
+  "commit": "2dc0bec8",
+  "builtAt": "2026-12-31"
+}
