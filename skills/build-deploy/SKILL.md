@@ -43,7 +43,7 @@ description: Build a Zoho Creator app from a description or import an existing a
 > Confirm the CLI with `"${CLAUDE_PLUGIN_ROOT}/scripts/zohocreator" --version`. If that
 > prints a version, you are done. If it prints
 > `zohocreator is not installed`, stop and ask the user to run
-> `npm install -g @zohocorp/zohocreator` in a terminal, then try again. Do not install
+> `npm install -g @zoho-corp/zohocreator` in a terminal, then try again. Do not install
 > it yourself.
 >
 > If the toolkit path above is also missing, this tries every known location in order
@@ -128,7 +128,7 @@ docs imply.
 Everything is reached through one command, written `zohocreator` throughout: the
 **`zohocreator` CLI** (compile/validate, pack, ZCS component lookup, account login,
 split, import-app, create-app — Node 26.12.1+). The CLI is not part of this
-skill: the user installs it once with `npm install -g @zohocorp/zohocreator`.
+skill: the user installs it once with `npm install -g @zoho-corp/zohocreator`.
 
 Run it exactly as the preamble above says. Your working directory is the user's app,
 not the bundle, so pass **absolute** paths for the app you are working on — and never hold one in a shell
@@ -881,7 +881,7 @@ Full guidance in `docs/page/` and `docs/library/`.
 This skill generates and validates a DS app **locally**. To talk to a live Zoho
 Creator account, use the **`zohocreator` CLI** (config in `~/.zcreator/`, tokens in
 the OS keychain; run `zohocreator status` to see the current state). The CLI is
-**installed by the user**, once, with `npm install -g @zohocorp/zohocreator`, and
+**installed by the user**, once, with `npm install -g @zoho-corp/zohocreator`, and
 `zohocreator` runs it. It requires Node.js 26.12.1+ on the machine; confirm with
 `zohocreator --version`. If that reports `zohocreator is not installed`, ask the user to
 run that install command. If it reports Node is missing, ask the user to install

@@ -7,7 +7,7 @@ The `zohocreator` CLI is not in the kit. The user installs it once, and the bund
 wrapper runs it:
 
 ```
-npm install -g @zohocorp/zohocreator
+npm install -g @zoho-corp/zohocreator
 ```
 
 The CLI documents its own commands: `zohocreator --help`.

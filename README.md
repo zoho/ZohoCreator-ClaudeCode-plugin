@@ -17,7 +17,7 @@ Version 0.1.0-beta1 built on 2026-12-31
 | Needs | Used for |
 |---|---|
 | **Node.js 26.12.1+** | the `zohocreator` CLI runs on it |
-| **The `zohocreator` CLI** | everything runs through it. Install it once: `npm install -g @zohocorp/zohocreator` |
+| **The `zohocreator` CLI** | everything runs through it. Install it once: `npm install -g @zoho-corp/zohocreator` |
 | **Java** | compiling. The CLI downloads it on the first compile when your machine has none it can use |
 
 Ask Claude to run `zohocreator --version` to see whether the CLI and Node are in place.
@@ -89,7 +89,7 @@ zohocreator --version
 Claude runs the CLI through the plugin's wrapper, which keeps the plugin's Creator login
 separate. Typing `zohocreator` in your own terminal runs the same CLI with its own login.
 
-If it says `zohocreator is not installed`, run `npm install -g @zohocorp/zohocreator`.
+If it says `zohocreator is not installed`, run `npm install -g @zoho-corp/zohocreator`.
 If that prints a version, the CLI is installed and Node works, so the problem is in
 the app rather than the install. `BUNDLE.json` at the bundle root records which build
 this is — version, commit, and date — which is what to quote when reporting a problem.

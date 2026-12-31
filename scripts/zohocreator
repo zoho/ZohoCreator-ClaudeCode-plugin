@@ -7,7 +7,7 @@
 # file, and nothing else about finding or launching the CLI changes.
 #
 # The CLI itself is not in the bundle: it is the `zohocreator` the user installed with
-# `npm install -g @zohocorp/zohocreator`, found on PATH.
+# `npm install -g @zoho-corp/zohocreator`, found on PATH.
 #
 # Why it exists at all, rather than the agent calling the CLI directly: this is the one
 # place that can set the per-host token-store namespace. The CLI on PATH works when
@@ -73,7 +73,7 @@ find_installed_cli() {
 
 REAL=$(find_installed_cli) || {
     echo "zohocreator is not installed." >&2
-    echo "  Install it with: npm install -g @zohocorp/zohocreator" >&2
+    echo "  Install it with: npm install -g @zoho-corp/zohocreator" >&2
     exit 3
 }
 

@@ -14,7 +14,7 @@
 #   ./install.sh                 record the path, then check the CLI runs
 #
 # The `zohocreator` CLI is not in the kit and is not linked from here: the user installs
-# it with `npm install -g @zohocorp/zohocreator`, and npm puts it on PATH.
+# it with `npm install -g @zoho-corp/zohocreator`, and npm puts it on PATH.
 #
 # Engine-owned and identical in every bundle: the thing it records differs per
 # host, the recording does not. Every host targeted so far installs into a

@@ -41,7 +41,7 @@ for %%D in ("%PATH:;=" "%") do if not defined REAL (
 )
 if not defined REAL (
     >&2 echo zohocreator is not installed.
-    >&2 echo   Install it with: npm install -g @zohocorp/zohocreator
+    >&2 echo   Install it with: npm install -g @zoho-corp/zohocreator
     exit /b 3
 )
 
